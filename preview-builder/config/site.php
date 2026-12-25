@@ -11,7 +11,7 @@
  */
 
 $company = [
-    'name' => 'Knoz Tech',
+    'name' => 'Katechs',
     'email' => 'info@knoztech.com',
 ];
 
@@ -26,7 +26,7 @@ $settings = [
     'phone_display' => 'yes',
     'phone' => '',                         // empty = uses $LANG.headerphone
     'country_calling_code_phone' => '',
-    'header_logo' => '/templates/hostx-child/images/logo.png',
+    'header_logo' => '/templates/hostx-child/images/katechs-logo.png',
     'header_logo_link' => '/index.php',
     'header_logo_height' => '',
     'header_logo_width' => '',

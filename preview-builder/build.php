@@ -28,7 +28,8 @@ define('PARENT_CART', 'standard_cart');
 // Language: the Katechs build makes Arabic (default, at /) and then English (at /en/).
 define('BUILD_LANG', getenv('PREVIEW_LANG') ?: (THEME === 'hostx-child' ? 'english' : 'arabic'));
 define('IS_FIRST_RUN', BUILD_LANG !== 'english' || THEME === 'hostx-child');
-define('OUT_ROOT', ROOT . '/preview');
+// The HostX preview goes to its own folder so both previews can be open (Katechs :8080, HostX :8081).
+define('OUT_ROOT', ROOT . (THEME === 'hostx-child' ? '/preview-hostx' : '/preview'));
 define('OUT', OUT_ROOT . (IS_FIRST_RUN ? '' : '/en'));
 
 require VENDOR . '/smarty/libs/Smarty.class.php';
@@ -792,6 +793,10 @@ if (IS_FIRST_RUN) {
     // WHMCS's own TLD logos are not public; HostX's domain icons stand in for them.
     $copied += syncAssets(TEMPLATES . '/hostx-child/domain_icons', OUT_ROOT . '/assets/img/tld_logos');
     $copied += syncAssets(BUILDER . '/static', OUT_ROOT, true);
+    if (THEME === 'hostx-child') {
+        $bat = OUT_ROOT . '/start-preview.bat';
+        file_put_contents($bat, str_replace('8080', '8081', file_get_contents($bat)));
+    }
 }
 
 file_put_contents(OUT . '/_routes.json', json_encode($routes, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
@@ -830,7 +835,7 @@ if (IS_FIRST_RUN) {
 // ---------------------------------------------------------------- report
 ksort($log['missingLang']);
 ksort($log['untranslated']);
-$reportFile = BUILDER . '/build-report' . (IS_FIRST_RUN ? '' : '-' . BUILD_LANG) . '.txt';
+$reportFile = BUILDER . '/build-report' . (THEME === 'hostx-child' ? '-hostx' : '') . (IS_FIRST_RUN ? '' : '-' . BUILD_LANG) . '.txt';
 $report = "Preview build " . date('Y-m-d H:i:s') . " (theme " . THEME . ", language " . BUILD_LANG . ")\n\n"
     . "PAGES\n" . implode("\n", $log['pages']) . "\n\n"
     . "ERRORS (" . count($log['errors']) . ")\n" . implode("\n", array_unique($log['errors'])) . "\n\n"
@@ -848,5 +853,5 @@ if (THEME === 'katechs' && BUILD_LANG !== 'english') {
     putenv('PREVIEW_LANG=english');
     passthru('"' . PHP_BINARY . '" -d extension=zip "' . __FILE__ . '"');
 } else {
-    echo "Report: " . BUILDER . "/build-report" . (IS_FIRST_RUN ? '' : '-english') . ".txt\n";
+    echo "Report: $reportFile\n";
 }

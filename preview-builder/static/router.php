@@ -29,9 +29,10 @@ $isAsset = preg_match('/\.(css|js|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|eot|map|
 if (!$isAsset && $_SERVER['REQUEST_METHOD'] === 'GET' && !getenv('PREVIEW_NO_AUTOBUILD')) {
     $root = dirname(__DIR__);
     $builder = $root . '/preview-builder';
+    $theme = basename(__DIR__) === 'preview-hostx' ? 'hostx-child' : 'katechs'; // which preview this is
     $stamp = @filemtime(__DIR__ . '/_routes.json') ?: 0;
     $watch = [
-        $root . '/Template-WHMCS/HostxV3.0.1-Whmcs8.11.X/katechs_dir/templates/katechs',
+        $root . '/Template-WHMCS/HostxV3.0.1-Whmcs8.11.X/katechs_dir/templates/' . $theme,
         $root . '/Template-WHMCS/HostxV3.0.1-Whmcs8.11.X/katechs_dir/templates/orderforms/katechs_cart',
         $root . '/Template-WHMCS/HostxV3.0.1-Whmcs8.11.X/katechs_dir/lang/overrides',
         $builder . '/config', $builder . '/lib', $builder . '/static',
@@ -54,6 +55,7 @@ if (!$isAsset && $_SERVER['REQUEST_METHOD'] === 'GET' && !getenv('PREVIEW_NO_AUT
     }
     if ($changed) {
         $out = [];
+        putenv('PREVIEW_THEME=' . $theme);
         exec('"' . PHP_BINARY . '" -d extension=zip "' . $builder . '/build.php" 2>&1', $out);
         error_log('[preview] rebuilt: ' . ($out[0] ?? ''));
         if (preg_match('/[1-9]\d* errors/', $out[0] ?? '')) {

@@ -1,0 +1,207 @@
+/*
+ * Katechs restyle of HostX (loaded last by includes/head.tpl).
+ * Only colours, type, radii and shadows change; HostX layout and markup stay as they are.
+ * Values from site-pack/design-system.md.
+ */
+
+@font-face { font-family: 'Almarai'; src: url('../fonts/almarai-300.ttf') format('truetype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Almarai'; src: url('../fonts/almarai-400.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Almarai'; src: url('../fonts/almarai-700.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Almarai'; src: url('../fonts/almarai-800.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+
+/* ---------- Colour tokens: HostX variables mapped to Katechs ---------- */
+:root,
+html body,
+html body[class] {
+    --k-ground: #F5F4F2;
+    --k-band: #ECEBE8;
+    --k-navy: #0A1F44;
+    --k-header: #060C4A;
+    --k-cyan: #1DD3F8;
+    --k-cyan-dark: #0F8FAE;
+    --k-mustard: #E0A82E;
+    --k-muted: #5B6577;
+    --k-raise: 0 18px 40px -24px rgba(10, 31, 68, .35), 0 2px 6px rgba(10, 31, 68, .06);
+    --k-light: 0 8px 22px -14px rgba(10, 31, 68, .28);
+    --k-pressed: inset 0 2px 5px rgba(10, 31, 68, .12);
+
+    --black: #0A1F44 !important;
+    --white: #fff !important;
+    --grey: #5B6577 !important;
+    --primary-color: #1DD3F8 !important;
+    --secondary-color: #0A1F44 !important;
+    --light-secondary-color: #1B3466 !important;
+    --light-primary-color: #E3F8FD !important;
+    --bg-light-grey: #F5F4F2 !important;
+    --bg-dark-grey: #ECEBE8 !important;
+    --bg-white: #fff !important;
+    --bg-primary-color: #1DD3F8 !important;
+    --bg-light-primary-color: #E3F8FD !important;
+    --bg-secondary-color: #0A1F44 !important;
+    --bg-secondary--dark: #060C4A !important;
+    --border-color: #E4E2DE !important;
+    --green-tick: #0F8FAE !important;
+
+    --text-color: #0A1F44 !important;
+    --heading-color: #0A1F44 !important;
+    --heading-text-color: #0A1F44 !important;
+    --main-heading-color: #0A1F44 !important;
+    --section-heading-color: #0A1F44 !important;
+
+    --btn-primary-bgcolor: #1DD3F8 !important;
+    --btn-primary-color: #0A1F44 !important;
+    --btn-primary-border: #1DD3F8 !important;
+    --btn-primary-bgcolor-hover: #0A1F44 !important;
+    --btn-primary-color-hover: #fff !important;
+
+    --btn-secondary-bgcolor: #0A1F44 !important;
+    --btn-secondary-color: #fff !important;
+    --btn-secondary-border: #0A1F44 !important;
+    --btn-secondary-bgcolor-hover: #1DD3F8 !important;
+    --btn-secondary-color-hover: #0A1F44 !important;
+}
+
+/* ---------- Type ---------- */
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, td, th, label, small, strong,
+a:not([class*="fa"]),
+button, input, select, textarea, .btn {
+    font-family: 'Almarai', 'Inter', system-ui, sans-serif !important;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 700; letter-spacing: 0; }
+body { background-color: #F5F4F2; color: #0A1F44; }
+p { color: #5B6577; }
+
+/* ---------- Header: Katechs navy ---------- */
+header.header,
+.header.wgs-new-header-top-latest,
+.hostx-navigation-selected-mega-menu-latest header.header {
+    background: #060C4A !important;
+}
+
+/* ---------- Buttons: cyan with navy text, 10px radius ---------- */
+.btn, .btn-primary, .btn-default, .btn-success, .btn-info,
+a.btn, button.btn, input[type="submit"].btn {
+    border-radius: 10px !important;
+    font-weight: 700;
+    transition: background-color .25s, color .25s, border-color .25s, box-shadow .25s;
+}
+.btn-primary, .btn-success, .btn-info, .btn-order-now, .btn-checkout {
+    background-color: #1DD3F8 !important;
+    border-color: #1DD3F8 !important;
+    color: #0A1F44 !important;
+    box-shadow: var(--k-light);
+}
+.btn-primary:hover, .btn-primary:focus, .btn-success:hover, .btn-info:hover,
+.btn-order-now:hover, .btn-checkout:hover {
+    background-color: #0A1F44 !important;
+    border-color: #0A1F44 !important;
+    color: #fff !important;
+}
+.btn-default, .btn-secondary {
+    background-color: #fff !important;
+    border-color: #E4E2DE !important;
+    color: #0A1F44 !important;
+}
+.btn-default:hover, .btn-secondary:hover { border-color: #1DD3F8 !important; color: #0A1F44 !important; }
+
+/* ---------- Cards, panels, plan boxes: 16px radius + soft raise ---------- */
+.card, .panel, .well, .tile, .modal-content,
+.price_list, .pricing-box, .plan-box, .package,
+.product, .domain-pricing, .client-home-panels .panel {
+    border-radius: 16px !important;
+    border-color: #E4E2DE !important;
+    box-shadow: var(--k-raise);
+}
+.card-header, .panel-heading { border-radius: 16px 16px 0 0 !important; }
+
+/* ---------- Forms: pressed inputs, 12px radius, cyan focus ---------- */
+.form-control, .custom-select, select.form-control, textarea.form-control,
+input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="number"], input[type="search"] {
+    border-radius: 12px;
+    background-color: #F5F4F2;
+    border: 1px solid #E4E2DE;
+    box-shadow: var(--k-pressed);
+    color: #0A1F44;
+}
+.form-control:focus, input:focus, select:focus, textarea:focus {
+    border-color: #1DD3F8 !important;
+    box-shadow: 0 0 0 3px rgba(29, 211, 248, .25) !important;
+    outline: 0;
+}
+
+/* ---------- Links, ticks, labels ---------- */
+a { color: #0F8FAE; }
+a:hover { color: #0A1F44; }
+.label-success, .badge-success, .label.label-success { background-color: #1DD3F8 !important; color: #0A1F44 !important; border-color: #1DD3F8 !important; }
+.label-warning, .badge-warning { background-color: #E0A82E !important; color: #0A1F44 !important; }
+
+/* ---------- Tables: no heavy lines ---------- */
+.table > thead > tr > th, .table thead th { background: #ECEBE8; color: #0A1F44; border: 0 !important; font-weight: 700; }
+.table td, .table th { border-color: #ECEBE8 !important; }
+
+/* ---------- Media ---------- */
+img.img-rounded, .media img { border-radius: 6px; }
+
+/* ---------- Footer ---------- */
+footer, .footer, footer.footer { background-color: #060C4A !important; }
+
+/* ---------- Main navigation bar: navy like the Katechs site ---------- */
+.hostx-nav-mega-menu-latest-style .top-mega-menu-latest-cls,
+nav.top-mega-menu-latest-cls {
+    background-color: #060C4A !important;
+    border-color: #060C4A !important;
+    box-shadow: 0 10px 28px -18px rgba(6, 12, 74, .8);
+}
+nav.top-mega-menu-latest-cls .list-menu > li > a,
+nav.top-mega-menu-latest-cls .list-menu > li > a i,
+nav.top-mega-menu-latest-cls .country-list-menu-btn > a,
+nav.top-mega-menu-latest-cls .country-list-menu-btn > a i {
+    color: #fff !important;
+}
+nav.top-mega-menu-latest-cls .list-menu > li > a:hover { color: #1DD3F8 !important; }
+header.header.wgs-new-header-top-latest { background: #030722 !important; }
+
+/* ---------- Home banner: navy with a cyan glow instead of flat primary colour ---------- */
+.new_hx-banner {
+    background: radial-gradient(60% 80% at 85% 20%, rgba(29, 211, 248, .22), transparent 60%),
+                linear-gradient(135deg, #0A1F44 0%, #060C4A 100%) !important;
+}
+.new_hx-banner h1, .new_hx-banner h2, .new_hx-banner h3, .new_hx-banner p,
+.new_hx-banner .hx-banner-list, .new_hx-banner .hx-banner-list * { color: #fff !important; }
+.new_hx-banner .hx-list { background: rgba(255, 255, 255, .06); border-radius: 16px; }
+.banner-bottombar { background: #060C4A !important; }
+
+/* ---------- Feature tiles (cloud hosting block): navy tile instead of the red image ---------- */
+.cloud_hosting .right .hosting_box {
+    border-radius: 16px !important;
+    box-shadow: var(--k-raise);
+}
+.cloud_hosting .right .hosting_box:not(.mt-3) {
+    background-image: none !important;
+    background-color: #0A1F44 !important;
+}
+.cloud_hosting .right .hosting_box:not(.mt-3) h2,
+.cloud_hosting .right .hosting_box:not(.mt-3) p { color: #fff !important; }
+.cloud_hosting .right .hosting_box.mt-3 { background-color: #ECEBE8 !important; }
+
+/* Hard-coded HostX reds left in hostx.css */
+.text-danger { color: #B4232C !important; }
+
+/* ---------- HostX button classes (button-style / hx-primary-btn / hx-secondary) ---------- */
+.button-style, .hx-primary-btn, .hx-secondary, .hx-getstart-btn { border-radius: 10px !important; font-weight: 700 !important; }
+.new_hx-banner .hx-secondary, .new_hx-banner .hx-getstart-btn {
+    background: #1DD3F8 !important; border-color: #1DD3F8 !important; color: #0A1F44 !important;
+}
+.new_hx-banner .hx-secondary:hover, .new_hx-banner .hx-getstart-btn:hover {
+    background: #fff !important; border-color: #fff !important; color: #0A1F44 !important;
+}
+
+/* ---------- Client area: the Katechs logo is white, so its corner sits on navy ---------- */
+.whmcs-client-area-header .navbar-brand {
+    background: #060C4A;
+    border-radius: 12px;
+    padding: 10px 16px !important;
+}
+.whmcs-client-area-header .navbar-brand img { max-height: 48px; width: auto; }

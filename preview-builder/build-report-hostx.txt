@@ -1,0 +1,78 @@
+Preview build 2026-12-25 02:11:15 (theme hostx-child, language english)
+
+PAGES
+ok     index.php                    -> index.html
+ok     web-hosting.php              -> web-hosting.html
+ok     wordpress-hosting.php        -> wordpress-hosting.html
+ok     vps-hosting.php              -> vps-hosting.html
+ok     website-design.php           -> website-design.html
+ok     ssl-certificate.php          -> ssl-certificate.html
+ok     domain.php                   -> domain.html
+ok     cpanel-hosting.php           -> cpanel-hosting.html
+ok     plesk-hosting.php            -> plesk-hosting.html
+ok     windows-hosting.php          -> windows-hosting.html
+ok     dedicated-server.php         -> dedicated-server.html
+ok     enterprise-servers.php       -> enterprise-servers.html
+ok     game-servers.php             -> game-servers.html
+ok     developer-friendly.php       -> developer-friendly.html
+ok     vps-publiccloud.php          -> vps-publiccloud.html
+ok     vps-privatecloud.php         -> vps-privatecloud.html
+ok     about-us.php                 -> about-us.html
+ok     offers.php                   -> offers.html
+ok     privacy-policy.php           -> privacy-policy.html
+ok     refund-policy.php            -> refund-policy.html
+ok     terms-and-conditions.php     -> terms-and-conditions.html
+ok     comingsoon.php               -> comingsoon.html
+ok     cart.php?gid=1               -> cart/group-1.html
+ok     cart.php                     -> cart/index.html
+ok     cart.php?gid=2               -> cart/group-2.html
+ok     cart.php?gid=3               -> cart/group-3.html
+ok     cart.php?gid=4               -> cart/group-4.html
+ok     cart.php?a=add&pid=27        -> cart/configure-27.html
+ok     cart.php?a=add&pid=28        -> cart/configure-28.html
+ok     cart.php?a=add&pid=29        -> cart/configure-29.html
+ok     cart.php?a=add&pid=31        -> cart/configure-31.html
+ok     cart.php?a=add&pid=32        -> cart/configure-32.html
+ok     cart.php?a=add&pid=33        -> cart/configure-33.html
+ok     cart.php?a=add&pid=34        -> cart/configure-34.html
+ok     cart.php?a=add&pid=35        -> cart/configure-35.html
+ok     cart.php?a=add&pid=36        -> cart/configure-36.html
+ok     cart.php?a=add&pid=37        -> cart/configure-37.html
+ok     cart.php?a=add&pid=38        -> cart/configure-38.html
+ok     cart.php?a=add&pid=41        -> cart/configure-41.html
+ok     cart.php?a=add&pid=42        -> cart/configure-42.html
+ok     cart.php?a=add&domain=register -> cart/domain-register.html
+ok     cart.php?a=add&domain=transfer -> cart/domain-transfer.html
+ok     cart.php?a=view              -> cart/view.html
+ok     cart.php?a=checkout          -> cart/checkout.html
+ok     cart.php?a=complete          -> cart/complete.html
+ok     login.php                    -> client/login.html
+ok     register.php                 -> client/register.html
+ok     password-reset.php           -> client/password-reset.html
+ok     contact.php                  -> client/contact.html
+ok     announcements.php            -> client/announcements.html
+ok     index.php?rp=/announcements  -> client/announcements.html
+ok     knowledgebase.php            -> client/knowledgebase.html
+ok     index.php?rp=/knowledgebase  -> client/knowledgebase.html
+ok     downloads.php                -> client/downloads.html
+ok     serverstatus.php             -> client/serverstatus.html
+ok     clientarea.php               -> client/home.html
+ok     clientarea.php?action=services -> client/services.html
+ok     clientarea.php?action=products -> client/services.html
+ok     clientarea.php?action=productdetails -> client/product-details.html
+ok     clientarea.php?action=domains -> client/domains.html
+ok     clientarea.php?action=domaindetails -> client/domain-details.html
+ok     clientarea.php?action=invoices -> client/invoices.html
+ok     clientarea.php?action=quotes -> client/quotes.html
+ok     clientarea.php?action=details -> client/details.html
+ok     clientarea.php?action=changepw -> client/change-password.html
+ok     clientarea.php?action=addfunds -> client/add-funds.html
+ok     supporttickets.php           -> client/tickets.html
+ok     viewticket.php               -> client/view-ticket.html
+ok     submitticket.php             -> client/submit-ticket.html
+
+ERRORS (0)
+
+
+MISSING STRINGS (0) - not in any language file; shown with a readable fallback
+

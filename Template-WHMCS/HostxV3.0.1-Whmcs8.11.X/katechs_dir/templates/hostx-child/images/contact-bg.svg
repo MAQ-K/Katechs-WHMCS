@@ -4,8 +4,8 @@
 <rect y="0.5" width="1920" height="320" fill="#434C7E"/>
 </mask>
 <g mask="url(#mask0_4315_6637)">
-<rect x="-95.7188" y="-69.3672" width="2078.18" height="394.365" fill="#17494D"/>
-<rect x="1344" y="-69" width="638" height="394" fill="#F51624"/>
+<rect x="-95.7188" y="-69.3672" width="2078.18" height="394.365" fill="#0A1F44"/>
+<rect x="1344" y="-69" width="638" height="394" fill="#0F8FAE"/>
 </g>
 <rect x="1053" width="570" height="321" fill="url(#pattern0_4315_6637)"/>
 <defs>
