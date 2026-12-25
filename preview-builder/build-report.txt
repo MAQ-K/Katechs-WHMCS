@@ -1,0 +1,339 @@
+Preview build 2026-12-25 01:54:01 (theme katechs, language arabic)
+
+PAGES
+ok     styleguide.php               -> styleguide.html
+ok     index.php                    -> index.html
+ok     hosting.php                  -> hosting.html
+ok     cart.php?gid=1               -> cart/group-1.html
+ok     cart.php                     -> cart/index.html
+ok     cart.php?gid=2               -> cart/group-2.html
+ok     cart.php?gid=3               -> cart/group-3.html
+ok     cart.php?gid=4               -> cart/group-4.html
+ok     cart.php?a=add&pid=27        -> cart/configure-27.html
+ok     cart.php?a=add&pid=28        -> cart/configure-28.html
+ok     cart.php?a=add&pid=29        -> cart/configure-29.html
+ok     cart.php?a=add&pid=31        -> cart/configure-31.html
+ok     cart.php?a=add&pid=32        -> cart/configure-32.html
+ok     cart.php?a=add&pid=33        -> cart/configure-33.html
+ok     cart.php?a=add&pid=34        -> cart/configure-34.html
+ok     cart.php?a=add&pid=35        -> cart/configure-35.html
+ok     cart.php?a=add&pid=36        -> cart/configure-36.html
+ok     cart.php?a=add&pid=37        -> cart/configure-37.html
+ok     cart.php?a=add&pid=38        -> cart/configure-38.html
+ok     cart.php?a=add&pid=41        -> cart/configure-41.html
+ok     cart.php?a=add&pid=42        -> cart/configure-42.html
+ok     cart.php?a=add&domain=register -> cart/domain-register.html
+ok     cart.php?a=add&domain=transfer -> cart/domain-transfer.html
+ok     cart.php?a=view              -> cart/view.html
+ok     cart.php?a=checkout          -> cart/checkout.html
+ok     cart.php?a=complete          -> cart/complete.html
+ok     login.php                    -> client/login.html
+ok     register.php                 -> client/register.html
+ok     password-reset.php           -> client/password-reset.html
+ok     contact.php                  -> client/contact.html
+ok     announcements.php            -> client/announcements.html
+ok     index.php?rp=/announcements  -> client/announcements.html
+ok     knowledgebase.php            -> client/knowledgebase.html
+ok     index.php?rp=/knowledgebase  -> client/knowledgebase.html
+ok     downloads.php                -> client/downloads.html
+ok     serverstatus.php             -> client/serverstatus.html
+ok     clientarea.php               -> client/home.html
+ok     clientarea.php?action=services -> client/services.html
+ok     clientarea.php?action=products -> client/services.html
+ok     clientarea.php?action=productdetails -> client/product-details.html
+ok     clientarea.php?action=domains -> client/domains.html
+ok     clientarea.php?action=domaindetails -> client/domain-details.html
+ok     clientarea.php?action=invoices -> client/invoices.html
+ok     clientarea.php?action=quotes -> client/quotes.html
+ok     clientarea.php?action=details -> client/details.html
+ok     clientarea.php?action=changepw -> client/change-password.html
+ok     clientarea.php?action=addfunds -> client/add-funds.html
+ok     supporttickets.php           -> client/tickets.html
+ok     viewticket.php               -> client/view-ticket.html
+ok     submitticket.php             -> client/submit-ticket.html
+
+ERRORS (0)
+
+
+MISSING STRINGS (1) - not in any language file; shown with a readable fallback
+transferdomain
+
+UNTRANSLATED (278) - no arabic text yet; English shown
+addfunds
+addfundsamount
+addfundsmaximum
+addfundsmaximumbalance
+addfundsminimum
+addfundsnonrefundable
+addmore
+addtocart
+announcementscontinue
+announcementstitle
+bandwidth
+cancel
+cart.applyCreditAmount
+cart.applyCreditAmountNoFurtherPayment
+cart.applyCreditSkip
+cart.availableCreditBalance
+cart.idnLanguage
+cart.idnLanguageDescription
+cart.selectIdnLanguageForRegister
+cartremoveitemconfirm
+changeDomainNS
+changeRegLock
+changenameservers
+checkout
+chooseFile
+clientAreaProductDownloadsAvailable
+clientHomeSearchKb
+clientareaaddonpricing
+clientareaaddress1
+clientareaaddress2
+clientareacancelrequestbutton
+clientareacity
+clientareacompanyname
+clientareaconfirmpassword
+clientareacontactsemails
+clientareacountry
+clientareaemail
+clientareafirstname
+clientareahostingaddons
+clientareahostingdomain
+clientareahostingnextduedate
+clientareahostingregdate
+clientarealanguage
+clientarealastname
+clientarealastupdated
+clientareanameserver
+clientareapassword
+clientareaphonenumber
+clientareapostcode
+clientareasavechanges
+clientareastate
+clientareastatus
+clientregistertitle
+confirmnewpassword
+contactmessage
+contactsend
+continue
+copy
+createNewSupportRequest
+creditcardenternewcard
+default
+defaultbillingcontact
+diskSpace
+doToday
+domainChecker.contactSupport
+domainCheckerSalesGroup.hot
+domainCheckerSalesGroup.new
+domainCheckerSalesGroup.sale
+domainTldCategory.Popular
+domainaddons
+domainaddonsinfo
+domainautorenewstatus
+domaincheckernomoresuggestions
+domaincontactinfoedit
+domainlockingexp
+domainmanagens
+domainmassrenew
+domainname
+domainnameservers
+domainnsexp
+domainregisternsip
+domainregistrarlock
+domainreglockdisable
+domainreglockstatus
+domainrelease
+domainreleasedescription
+domainreleasetag
+domainrenew
+domainrenewexp
+domainsautorenew
+domainsautorenewdisable
+domainsautorenewenabled
+domainsmoresuggestions
+domainssuggestionswarnings
+domainstatus
+downloads.numDownloads
+downloadssearch
+downloadstitle
+emailMarketing.joinOurMailingList
+emailPreferences.affiliate
+emailPreferences.domain
+emailPreferences.general
+emailPreferences.invoice
+emailPreferences.product
+emailPreferences.support
+every
+existingpassword
+firstpaymentamount
+generatePassword.generatedPw
+hostingInfo
+invoicesdatecreated
+invoicesdatedue
+invoicesstatus
+invoicestitle
+invoicestotal
+knowledgebase.numArticles
+knowledgebasepopular
+loginbutton
+loginemail
+loginrememberme
+maxFileSize
+more
+navdomains
+navinvoices
+navservices
+navtickets
+networkIssues.ftp
+networkIssues.http
+networkIssues.pop3
+networkissuesstatusopen
+networkstatusnone
+newpassword
+nextpage
+no
+norecordsfound
+nschoicecustom
+nschoicedefault
+orderForm.accountSecurity
+orderForm.addHosting
+orderForm.addToCart
+orderForm.authCode
+orderForm.authCodePlaceholder
+orderForm.authCodeTooltip
+orderForm.billingAddress
+orderForm.chooseFromRange
+orderForm.city
+orderForm.close
+orderForm.companyName
+orderForm.domainHasUnavailableTld
+orderForm.domainIsUnavailable
+orderForm.domainLengthRequirements
+orderForm.domainLetterOrNumber
+orderForm.domainOrKeyword
+orderForm.emailAddress
+orderForm.enterDomain
+orderForm.enterPersonalDetails
+orderForm.exploreNow
+orderForm.extendExclusions
+orderForm.firstName
+orderForm.generatingSuggestions
+orderForm.help
+orderForm.lastName
+orderForm.optional
+orderForm.packagesForBudget
+orderForm.personalInformation
+orderForm.phoneNumber
+orderForm.postcode
+orderForm.removeItem
+orderForm.required
+orderForm.searching
+orderForm.shortPerYear
+orderForm.singleTransfer
+orderForm.state
+orderForm.streetAddress
+orderForm.streetAddress2
+orderForm.suggestedDomains
+orderForm.transferDomain
+orderForm.transferExtend
+orderForm.transferToUs
+orderForm.year
+orderPromoCodePlaceholder
+orderbillingcycle
+orderdomain
+orderfree
+orderpaymentmethod
+orderpaymenttermonetime
+orderproduct
+ordersetupfee
+ordertosagreement
+orderyears
+overview
+paymentMethodsManage.cardNumberNotValid
+paymentMethodsManage.cvcNumberNotValid
+paymentMethodsManage.expiryDateNotValid
+paymentMethodsManage.unsupportedCardType
+paymentmethod
+paymentmethoddefault
+pleasewait
+previouspage
+pricing.browseExtByCategory
+pricing.register
+pricing.renewal
+pricing.selectExtCategory
+pricing.transfer
+pwdoesnotmatch
+pwreset
+pwresetemailneeded
+pwresetsubmit
+pwstrength
+pwstrengthenter
+pwstrengthmoderate
+pwstrengthrating
+pwstrengthstrong
+pwstrengthweak
+quotedatecreated
+quotenumber
+quotestage
+quotesubject
+quotevaliduntil
+readyforquestions
+recommendations.explain.generic
+recommendations.explain.product
+recommendations.learnMore
+recommendations.taglinePlaceholder
+recommendations.title.addedTo
+recommendations.title.generic
+recurringamount
+resourceUsage
+search
+serverchangepassword
+servername
+serverstatusheadingtext
+serverstatusphpinfo
+serverstatusserverload
+serverstatustitle
+serverstatusuptime
+serverusername
+sidebars.viewAccount.changePassword
+sslState.sslInactiveService
+support.postedBy
+support.requestor.operator
+support.requestor.owner
+supportticketsallowedextensions
+supportticketsclientemail
+supportticketsclientname
+supportticketsclose
+supportticketsdepartment
+supportticketsheader
+supportticketsreply
+supportticketsstatus
+supportticketssubject
+supportticketsticketattachments
+supportticketsticketlastupdated
+supportticketsticketsubject
+supportticketsticketsubmit
+supportticketsviewticket
+tableempty
+tablefiltered
+tablelength
+tableloading
+tablepagesfirst
+tablepageslast
+tablepagesnext
+tablepagesprevious
+tableprocessing
+tableshowing
+tableviewall
+transferdomain
+updateWhoisContact
+upgrade
+usedefaultcontact
+userLogin.createAccount
+userLogin.notRegistered
+userLogin.signInToContinue
+visitwebsite
+yes
+yourdomainplaceholder
+yourtldplaceholder

@@ -1,0 +1,12 @@
+# Katechs theme: the Katechs design system on top of WHMCS Twenty-One.
+name: "Katechs"
+description: "Katechs design (Arabic RTL first, English supported)"
+author: "Katechs"
+config:
+  parent: twenty-one
+properties:
+  serverSidePagination: false # Defines client side will handle pagination
+provides:
+  bootstrap: 4.5.3
+  jquery: 1.12.4
+  fontawesome: 5.10.1

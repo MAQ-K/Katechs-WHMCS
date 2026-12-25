@@ -1,0 +1,9 @@
+name: "Katechs Cart"
+description: "Katechs order form (restyles Standard Cart)"
+author: "Katechs"
+config:
+  parent: standard_cart
+dependencies:
+  bootstrap: 3||4
+  jquery: 1.12
+  fontawesome: 5

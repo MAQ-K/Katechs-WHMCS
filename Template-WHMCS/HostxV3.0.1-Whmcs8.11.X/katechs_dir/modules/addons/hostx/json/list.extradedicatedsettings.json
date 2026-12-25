@@ -1,0 +1,67 @@
+{
+    "flags-data": {
+        "arabic":"ps",
+        "azerbaijani":"az",
+        "catalan":"nu",
+        "chinese":"cn",
+        "croatian":"hr",
+        "czech":"cz",
+        "danish":"jo",
+        "dutch":"an",
+        "english":"us",
+        "estonian":"ee",
+        "farsi":"pe",
+        "french":"pf",
+        "german":"de",
+        "hebrew":"il",
+        "hungarian":"hu",
+        "portuguese-pt":"pt",
+        "italian":"it",
+        "macedonian":"mk",
+        "norwegian":"no",
+        "portuguese-br":"br",
+        "romanian":"td",
+        "russian":"ru",
+        "spanish":"es",
+        "swedish":"sk",
+        "turkish":"tr",
+        "ukranian":"ua",
+        "korean" : "kr",
+        "japanese" : "jp"            
+    },
+    "server-location":{
+        "au" : "Asia Pacific, Australia",
+        "gb" : "United Kingdom",
+        "sg" : "Singapore",
+        "ca" : "Canada",
+        "pl" : "Poland",
+        "es" : "Spanish",
+        "fr" : "France",
+        "kr" : "korean"            
+    },
+    "home-banner":{
+        "USD": "5.33",
+        "GBP": "9.99"
+    },
+    "disk-option":{
+        "sata":"sata",
+        "ssd":"ssd",
+        "sas":"sas",
+        "NVMe":"NVMe"
+    },
+    "dedicated-price-filter":{
+        "USD":{"min":"0","max":"1000"},
+        "GBP":{"min":"0","max":"1200"},
+        "INR":{"min":"0","max":"50000"}
+    },
+    "dedicated-ram-filter":{
+        "8":"8", 
+        "16":"16", 
+        "32":"32", 
+        "64":"64", 
+        "128":"128", 
+        "256":"256", 
+        "512":"512", 
+        "1536":"1536"
+    }
+}

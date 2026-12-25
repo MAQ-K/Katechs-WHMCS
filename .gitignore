@@ -1,0 +1,6 @@
+# Original theme zips: over GitHub's 100 MB file limit (unzipped copy is in the repo)
+*.zip
+# Office lock files
+~$*
+# Builder scratch (Smarty compile cache, logs)
+preview-builder/tmp/

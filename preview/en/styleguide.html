@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Design guide - Knoz Tech</title>
+        <!-- Styling: Twenty-One (mirrored for right-to-left languages) + the Katechs design system -->
+<link rel="icon" type="image/png" href="/templates/katechs/images/favicon.png">
+<link href="/templates/twenty-one/css/all.min.css?v=preview" rel="stylesheet">
+<link href="/templates/twenty-one/css/theme.min.css?v=preview" rel="stylesheet">
+<link href="/assets/css/fontawesome-all.min.css" rel="stylesheet">
+<link href="/templates/katechs/css/katechs.css?v=preview" rel="stylesheet">
+
+<script>
+    var csrfToken = 'preview',
+        markdownGuide = 'Markdown Guide',
+        locale = 'en',
+        saved = 'saved',
+        saving = 'autosaving',
+        whmcsBaseUrl = "";
+    </script>
+<script src="/templates/twenty-one/js/scripts.min.js?v=preview"></script>
+
+    
+</head>
+<body class="k-body primary-bg-color k-tpl-k-styleguide k-full" data-phone-cc-input="0">
+        
+
+    <header id="header" class="k-nav" data-k-nav>
+    <div class="container k-nav-inner">
+        <a class="k-nav-brand" href="/index.php">
+            <img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="180" height="69">
+        </a>
+
+        <div class="k-nav-collapse" id="kNavCollapse">
+            <ul class="k-nav-menu">
+                <li><a href="/about-us.php">About</a></li>
+                <li><a href="/hosting.php">Domains & Hosting</a></li>
+                <li><a href="/emails.php">Business Email</a></li>
+                <li>
+                    <a href="/services.php">Websites<i class="fas fa-chevron-down k-caret" aria-hidden="true"></i></a>
+                    <ul class="k-dropdown">
+                        <li><a href="/services.php">All website services</a></li>
+                        <li><a href="/custom-website.php">Custom website</a></li>
+                        <li><a href="/wordpress.php">WordPress</a></li>
+                        <li><a href="/online-store.php">Custom online store</a></li>
+                        <li><a href="/services.php#type-4">Consulting & optimisation</a></li>
+                    </ul>
+                </li>
+                <li><a href="/app-development.php">Mobile Apps</a></li>
+                <li><a href="/seo.php">SEO</a></li>
+                <li><a href="/digital-marketing.php">Digital Marketing</a></li>
+            </ul>
+            <div class="k-nav-support-wrap d-lg-none">
+                <a class="k-btn k-nav-support" href="/submitticket.php">Support <i class="fas fa-headset" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="k-nav-tools">
+                                                                        <a class="k-nav-icon k-nav-lang" href="//styleguide.php?language=arabic" title="العربية" lang="ar">ع</a>
+                                                                                                <a class="k-nav-icon" href="/cart.php?a=view" title="Shopping Cart">
+                <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                <span id="cartItemCount" class="k-count">0</span>
+                <span class="sr-only">Shopping Cart</span>
+            </a>
+            <div class="k-nav-account">
+                <a class="k-nav-icon" href="/clientarea.php" title="Login">
+                    <i class="fas fa-user" aria-hidden="true"></i>
+                    <span class="sr-only">Client Area</span>
+                </a>
+                <ul class="k-dropdown">
+                                            <li><a href="/login.php">Login</a></li>
+                        <li><a href="/register.php">Register</a></li>
+                        <li><a href="/password-reset.php">Forgot Password?</a></li>
+                                    </ul>
+            </div>
+            <a class="k-btn k-nav-support d-none d-lg-inline-flex" href="/submitticket.php">Support <i class="fas fa-headset" aria-hidden="true"></i></a>
+            <button class="k-nav-toggle" type="button" aria-controls="kNavCollapse" aria-expanded="false" aria-label="Menu" data-k-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+            
+    <main id="main-body" class="k-main">
+<div class="k-band-top">
+    <div class="container">
+        <nav class="k-crumb"><a href="/index.php">Home</a><span class="sep">&rsaquo;</span><span aria-current="page">Design guide</span></nav>
+        <h1>Design guide</h1>
+        <p>Every component of the Katechs design system as it appears in the theme, for review before the pages are built.</p>
+    </div>
+</div>
+
+<section class="k-section">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">01</span><h2 class="k-h2">Colours</h2></div>
+        <div class="k-sg-swatches">
+                            <div class="k-sg-swatch"><span style="background:#F5F4F2"></span><b>ground</b><small dir="ltr">#F5F4F2</small></div>
+                            <div class="k-sg-swatch"><span style="background:#ECEBE8"></span><b>band</b><small dir="ltr">#ECEBE8</small></div>
+                            <div class="k-sg-swatch"><span style="background:#FFFFFF"></span><b>surface</b><small dir="ltr">#FFFFFF</small></div>
+                            <div class="k-sg-swatch"><span style="background:#0A1F44"></span><b>navy</b><small dir="ltr">#0A1F44</small></div>
+                            <div class="k-sg-swatch"><span style="background:#060C4A"></span><b>header</b><small dir="ltr">#060C4A</small></div>
+                            <div class="k-sg-swatch"><span style="background:#1DD3F8"></span><b>cyan</b><small dir="ltr">#1DD3F8</small></div>
+                            <div class="k-sg-swatch"><span style="background:#E0A82E"></span><b>spice</b><small dir="ltr">#E0A82E</small></div>
+                            <div class="k-sg-swatch"><span style="background:#EAFCFF"></span><b>tint</b><small dir="ltr">#EAFCFF</small></div>
+                            <div class="k-sg-swatch"><span style="background:#212121"></span><b>heading</b><small dir="ltr">#212121</small></div>
+                            <div class="k-sg-swatch"><span style="background:#4D4D4D"></span><b>body</b><small dir="ltr">#4D4D4D</small></div>
+                            <div class="k-sg-swatch"><span style="background:#9CA3AF"></span><b>muted</b><small dir="ltr">#9CA3AF</small></div>
+                            <div class="k-sg-swatch"><span style="background:#C0392B"></span><b>error</b><small dir="ltr">#C0392B</small></div>
+                            <div class="k-sg-swatch"><span style="background:#0A7D3B"></span><b>success</b><small dir="ltr">#0A7D3B</small></div>
+                    </div>
+    </div>
+</section>
+
+<section class="k-section k-band">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">02</span><h2 class="k-h2">Typography</h2></div>
+        <div class="k-card">
+            <div class="k-hero">Your online success starts here</div>
+            <span class="k-eyebrow">Domains</span>
+            <h2 class="k-h2">Hosting that works <mark class="k-mark">without worrying you</mark></h2>
+            <h3 class="k-h3">Register a new domain</h3>
+            <p class="k-p">We help you pick a short, memorable name, register it in your name and connect it to hosting and email.</p>
+            <p class="k-small">We help you pick a short, memorable name, register it in your name and connect it to hosting and email.</p>
+        </div>
+    </div>
+</section>
+
+<section class="k-section">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">03</span><h2 class="k-h2">Buttons</h2></div>
+        <div class="k-sg-row">
+            <a href="#" class="k-btn">Choose your plan</a>
+            <a href="#" class="k-link">Learn more</a>
+            <button type="button" class="k-btn k-btn-ghost">Cancel</button>
+            <button type="button" class="k-btn" disabled>Unavailable</button>
+        </div>
+    </div>
+</section>
+
+<section class="k-section k-band" data-k-tabs-scope>
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">04</span><h2 class="k-h2">Cards and plans</h2></div>
+        <div class="k-sg-center">
+            <div class="k-tabs" role="tablist" data-k-tabs>
+                <button type="button" class="k-tab active" data-k-tab="y" aria-selected="true">Yearly</button>
+                <button type="button" class="k-tab" data-k-tab="t" aria-selected="false">3 years</button>
+            </div>
+        </div>
+                <div class="k-plans" data-k-panel="y">
+                                            <div class="k-plan">
+                                        <h3 class="k-plan-name">Silver hosting</h3>
+                                        <div class="k-plan-price">52.95 ج.م <small>/ year</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>1 Website</li><li>5GB SSD Storage</li><li>5GB Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=27&amp;billingcycle=annually" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                                            <div class="k-plan-ring">                <div class="k-plan k-popular">
+                    <span class="k-badge-popular">Most popular</span>                    <h3 class="k-plan-name">Golden Hosting</h3>
+                                        <div class="k-plan-price">132.95 ج.م <small>/ year</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>3 Website</li><li>10GB SSD Storage</li><li>10GB Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=28&amp;billingcycle=annually" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                </div>                                            <div class="k-plan">
+                                        <h3 class="k-plan-name">Diamond Hosting</h3>
+                                        <div class="k-plan-price">199.95 ج.م <small>/ year</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>Unlimited Website</li><li>Unlimited SSD storage</li><li>Unlimited Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=29&amp;billingcycle=annually" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                                    </div>
+                <div class="k-plans" data-k-panel="t" hidden>
+                                            <div class="k-plan">
+                                        <h3 class="k-plan-name">Silver hosting</h3>
+                                        <div class="k-plan-price">128.95 ج.م <small>/ 3</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>1 Website</li><li>5GB SSD Storage</li><li>5GB Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=27&amp;billingcycle=triennially" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                                            <div class="k-plan-ring">                <div class="k-plan k-popular">
+                    <span class="k-badge-popular">Most popular</span>                    <h3 class="k-plan-name">Golden Hosting</h3>
+                                        <div class="k-plan-price">297.00 ج.م <small>/ 3</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>3 Website</li><li>10GB SSD Storage</li><li>10GB Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=28&amp;billingcycle=triennially" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                </div>                                            <div class="k-plan">
+                                        <h3 class="k-plan-name">Diamond Hosting</h3>
+                                        <div class="k-plan-price">450.00 ج.م <small>/ 3</small></div>
+                    <hr class="k-plan-line">
+                    <ul class="k-ticks">
+                        <li>Unlimited Website</li><li>Unlimited SSD storage</li><li>Unlimited Traffic</li><li>Unlimited E-mails</li><li>Free Domain</li><li>Free SSL Certificate</li><li>Multilingual C-Panel</li>                    </ul>
+                    <a href="/cart.php?a=add&amp;pid=29&amp;billingcycle=triennially" class="k-btn k-btn-block">Order now</a>
+                    <p class="k-plan-note">Every plan includes a free SSL certificate</p>
+                </div>
+                                    </div>
+            </div>
+</section>
+
+<section class="k-section">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">05</span><h2 class="k-h2">Forms</h2></div>
+        <form class="k-search" action="/cart.php?a=add&amp;domain=register" method="post" style="margin-bottom:32px">
+            <input class="k-input" type="text" name="query" dir="auto" placeholder="Type the domain name you want" aria-label="Type the domain name you want">
+            <button type="submit" class="k-btn">Search domain</button>
+        </form>
+        <div class="k-card">
+            <div class="k-form-grid">
+                <div><label class="k-label" for="sgName">Name</label><input class="k-input" id="sgName" placeholder="Your name"></div>
+                <div><label class="k-label" for="sgEmail">Email</label><input class="k-input is-error" id="sgEmail" value="ahmed@" dir="ltr"><div class="k-field-error">Enter a valid email address</div></div>
+                <div><label class="k-label" for="sgSvc">Service</label><select class="k-select" id="sgSvc"><option>Domains & Hosting</option><option>Business Email</option></select></div>
+                <div><label class="k-label">&nbsp;</label><label><input type="checkbox" checked> Terms & conditions</label></div>
+                <div style="grid-column:1/-1"><label class="k-label" for="sgMsg">Your message</label><textarea class="k-textarea" id="sgMsg" rows="4"></textarea></div>
+                <div style="grid-column:1/-1"><button type="button" class="k-btn k-btn-block">Send</button></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="k-section k-band">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">06</span><h2 class="k-h2">Steps and numbers</h2></div>
+        <div class="k-steps" style="margin-bottom:24px">
+                            <div class="k-step k-rv" style="--i:1"><span class="k-step-n">01</span><h3 class="k-h3">Assess your site</h3><p class="k-small">We work out the right resources for your site before you pick a plan.</p></div>
+                            <div class="k-step k-rv" style="--i:2"><span class="k-step-n">02</span><h3 class="k-h3">Prepare the server</h3><p class="k-small">We work out the right resources for your site before you pick a plan.</p></div>
+                            <div class="k-step k-rv" style="--i:3"><span class="k-step-n">03</span><h3 class="k-h3">Move without downtime</h3><p class="k-small">We work out the right resources for your site before you pick a plan.</p></div>
+                            <div class="k-step k-rv" style="--i:4"><span class="k-step-n">04</span><h3 class="k-h3">Ongoing support</h3><p class="k-small">We work out the right resources for your site before you pick a plan.</p></div>
+                    </div>
+        <div class="k-stats">
+            <div><div class="k-stat">15+</div><div class="k-small">years of experience</div></div>
+            <div><div class="k-stat">500+</div><div class="k-small">projects delivered</div></div>
+            <div><div class="k-stat">99.9%</div><div class="k-small">uptime guarantee</div></div>
+            <div><div class="k-stat">24/7</div><div class="k-small">support</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="k-section">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">07</span><h2 class="k-h2">Tags and notices</h2></div>
+        <div class="k-sg-row" style="margin-bottom:24px">
+            <span class="k-tag k-tag-navy">.com</span>
+            <span class="k-tag k-tag-cyan">.net</span>
+            <span class="k-tag k-tag-white">.org</span>
+            <span class="k-tag k-tag-ok">Available</span>
+            <span class="k-tag k-tag-no">Taken</span>
+            <span class="k-tag k-tag-spice">Limited offer</span>
+            <ul class="k-pages"><li><a href="#">1</a></li><li><span class="current">2</span></li><li><a href="#">3</a></li></ul>
+        </div>
+        <div style="display:grid;gap:12px;max-width:820px;margin:0 auto">
+            <div class="k-notice">Note: plans renew automatically seven days before they expire.</div>
+            <div class="k-notice k-notice-ok">Done: we received your message and will reply during working hours.</div>
+            <div class="k-notice k-notice-err">Error: the message could not be sent, please try again.</div>
+        </div>
+    </div>
+</section>
+
+<section class="k-section k-band">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">08</span><h2 class="k-h2">Comparison table</h2></div>
+        <div class="k-card">
+            <table class="k-table">
+                <thead><tr><th>Feature</th><th>Silver hosting</th><th>Golden Hosting</th><th>Diamond Hosting</th></tr></thead>
+                <tbody>
+                    <tr><td>Storage</td><td>5 GB</td><td>15 GB</td><td>30 GB</td></tr>
+                    <tr><td>Email accounts</td><td>10</td><td>50</td><td>&infin;</td></tr>
+                    <tr><td>SSL</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section class="k-section">
+    <div class="container">
+        <div class="k-head"><span class="k-eyebrow">09</span><h2 class="k-h2">FAQ</h2></div>
+        <div class="k-faq">
+            <details open><summary>Does hosting include an SSL certificate?</summary><div class="k-faq-a">Yes. Every hosting plan includes a free SSL certificate, activated automatically.</div></details>
+            <details><summary>Will you move my site from another host?</summary><div class="k-faq-a">We move your site and email for free, with no downtime your visitors would notice.</div></details>
+        </div>
+    </div>
+</section>
+
+<section class="k-section k-band">
+    <div class="container">
+        <div class="k-cta">
+            <div>
+                <span class="k-eyebrow">Call to action</span>
+                <h2 class="k-h2">Ready to <mark class="k-mark">start your website</mark>?</h2>
+                <p class="k-p">Talk to us now and we will help you choose the right plan for your business.</p>
+                <div class="k-sg-row"><a href="/hosting.php" class="k-btn">Get started</a><a href="/contact.php" class="k-link">Contact us</a></div>
+            </div>
+            <div class="k-media"><img src="/templates/katechs/images/cta.jpg" alt=""></div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .k-sg-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; }
+    .k-sg-swatch { background: var(--k-surface); border-radius: var(--k-r-card); box-shadow: var(--k-raise); padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+    .k-sg-swatch span { height: 64px; border-radius: 10px; box-shadow: inset 0 0 0 1px rgba(15,23,42,.06); margin-bottom: 8px; }
+    .k-sg-swatch b { color: var(--k-heading); font-size: 14px; }
+    .k-sg-swatch small { color: var(--k-body); }
+    .k-sg-row { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; justify-content: center; }
+    .k-sg-center { text-align: center; margin-bottom: 36px; }
+</style>
+    </main>
+
+    <footer id="footer" class="k-footer">
+    <div class="container">
+        <div class="k-footer-grid">
+            <div>
+                <a class="k-footer-logo" href="/index.php"><img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="200" height="77"></a>
+                <p>We are a registered Egyptian company based in Cairo, offering complete digital solutions that help you reach your goals professionally. We specialise in designing innovative websites that meet all your needs.</p>
+                <p><strong>Tax ID: 107-241-769</strong></p>
+                <ul class="k-social">
+                    <li><a href="https://www.facebook.com/1katechs" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.instagram.com/ka.techs/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://x.com/KA_TECHS" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://www.youtube.com/@KATECHS-j9h" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@ka.techs" target="_blank" rel="noreferrer" aria-label="TikTok"><svg width="14" height="14" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3v178.8A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/hosting.php">Domains & Hosting</a></li>
+                    <li><a href="/emails.php">Business Email</a></li>
+                    <li><a href="/services.php">Websites</a></li>
+                    <li><a href="/seo.php">Search engine optimisation (SEO)</a></li>
+                    <li><a href="/app-development.php">Mobile apps</a></li>
+                    <li><a href="/digital-marketing.php">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Useful links</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/index.php">Home</a></li>
+                    <li><a href="/about-us.php">About us</a></li>
+                    <li><a href="/contact.php">Contact us</a></li>
+                    <li><a href="/privacy-policy.php">Terms & conditions</a></li>
+                    <li><a href="/jobs.php">Careers</a></li>
+                    <li><a href="/clientarea.php">Client area</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get in touch</h3>
+                <ul class="k-footer-info">
+                    <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span><a href="https://wa.me/201555085828" target="_blank" rel="noreferrer" dir="ltr">+201555085828</a></li>
+                    <li><i class="fas fa-envelope" aria-hidden="true"></i><span>Sales</span><a href="mailto:sales@katechs.com">sales@katechs.com</a></li>
+                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Address</span>Office RO1, Plus Mall Al Mostathmerin, Fifth Settlement, Cairo, Egypt</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="k-footer-shape" aria-hidden="true">
+        <img src="/templates/katechs/images/footer-shape-one.png" alt="" width="270" height="235">
+        <img src="/templates/katechs/images/footer-shape-two.png" alt="" width="270" height="235">
+    </div>
+</footer>
+<div class="k-footer-bar">
+    <div class="container">
+        <p>© 2011-2026 Konoz Al Jeel for Advanced Technology (KATECHS). All rights reserved.</p>
+            </div>
+</div>
+<a href="https://wa.me/201555085828" class="k-whatsapp" target="_blank" rel="noreferrer" aria-label="Chat with us on WhatsApp">
+    <img src="/templates/katechs/images/whatsapp.png" alt="" aria-hidden="true" width="56" height="56">
+</a>
+
+    <div id="fullpage-overlay" class="w-hidden">
+        <div class="outer-wrapper">
+            <div class="inner-wrapper">
+                <img src="/assets/img/overlay-spinner.svg" alt="">
+                <br>
+                <span class="msg"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal system-modal fade" id="modalAjax" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only">Close</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    Loading...
+                </div>
+                <div class="modal-footer">
+                    <div class="float-left loader">
+                        <i class="fas fa-circle-notch fa-spin"></i>
+                        Loading...
+                    </div>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        Close
+                    </button>
+                    <button type="button" class="btn btn-primary modal-submit">
+                        Submit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <form action="#" id="frmGeneratePassword">
+    <div class="modal fade" id="modalGeneratePassword">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h4 class="modal-title">
+                        Generate Password
+                    </h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger w-hidden" id="generatePwLengthError">
+                        Must be a number between 8 and 64
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwLength" class="col-sm-4 col-form-label">Password Length</label>
+                        <div class="col-sm-8">
+                            <input type="number" min="8" max="64" value="12" step="1" class="form-control input-inline input-inline-100" id="inputGeneratePasswordLength">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwOutput" class="col-sm-4 col-form-label">Generated Password</label>
+                        <div class="col-sm-8">
+                            <input type="text" class="form-control" id="inputGeneratePasswordOutput">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-8 offset-sm-4">
+                            <button type="submit" class="btn btn-default btn-sm">
+                                <i class="fas fa-plus fa-fw"></i>
+                                Generate new password
+                            </button>
+                            <button type="button" class="btn btn-default btn-sm copy-to-clipboard" data-clipboard-target="#inputGeneratePasswordOutput">
+                                <img src="/assets/img/clippy.svg" alt="Copy to clipboard" width="15">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        Close
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btnGeneratePasswordInsert" data-clipboard-target="#inputGeneratePasswordOutput">
+                        Copy to clipboard and Insert
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+    <script src="/templates/katechs/js/katechs.js?v=preview"></script>
+    
+
+</body>
+</html>

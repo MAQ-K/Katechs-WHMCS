@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Manage Domain - Knoz Tech</title>
+        <!-- Styling: Twenty-One (mirrored for right-to-left languages) + the Katechs design system -->
+<link rel="icon" type="image/png" href="/templates/katechs/images/favicon.png">
+<link href="/templates/twenty-one/css/all.min.css?v=preview" rel="stylesheet">
+<link href="/templates/twenty-one/css/theme.min.css?v=preview" rel="stylesheet">
+<link href="/assets/css/fontawesome-all.min.css" rel="stylesheet">
+<link href="/templates/katechs/css/katechs.css?v=preview" rel="stylesheet">
+
+<script>
+    var csrfToken = 'preview',
+        markdownGuide = 'Markdown Guide',
+        locale = 'en',
+        saved = 'saved',
+        saving = 'autosaving',
+        whmcsBaseUrl = "";
+    </script>
+<script src="/templates/twenty-one/js/scripts.min.js?v=preview"></script>
+
+    
+</head>
+<body class="k-body primary-bg-color k-tpl-clientareadomaindetails k-loggedin" data-phone-cc-input="0">
+        
+
+    <header id="header" class="k-nav" data-k-nav>
+    <div class="container k-nav-inner">
+        <a class="k-nav-brand" href="/index.php">
+            <img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="180" height="69">
+        </a>
+
+        <div class="k-nav-collapse" id="kNavCollapse">
+            <ul class="k-nav-menu">
+                <li><a href="/about-us.php">About</a></li>
+                <li><a href="/hosting.php">Domains & Hosting</a></li>
+                <li><a href="/emails.php">Business Email</a></li>
+                <li>
+                    <a href="/services.php">Websites<i class="fas fa-chevron-down k-caret" aria-hidden="true"></i></a>
+                    <ul class="k-dropdown">
+                        <li><a href="/services.php">All website services</a></li>
+                        <li><a href="/custom-website.php">Custom website</a></li>
+                        <li><a href="/wordpress.php">WordPress</a></li>
+                        <li><a href="/online-store.php">Custom online store</a></li>
+                        <li><a href="/services.php#type-4">Consulting & optimisation</a></li>
+                    </ul>
+                </li>
+                <li><a href="/app-development.php">Mobile Apps</a></li>
+                <li><a href="/seo.php">SEO</a></li>
+                <li><a href="/digital-marketing.php">Digital Marketing</a></li>
+            </ul>
+            <div class="k-nav-support-wrap d-lg-none">
+                <a class="k-btn k-nav-support" href="/submitticket.php">Support <i class="fas fa-headset" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="k-nav-tools">
+                                                                        <a class="k-nav-icon k-nav-lang" href="//clientarea.php?language=arabic" title="العربية" lang="ar">ع</a>
+                                                                                                <a class="k-nav-icon" href="/cart.php?a=view" title="Shopping Cart">
+                <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                <span id="cartItemCount" class="k-count">0</span>
+                <span class="sr-only">Shopping Cart</span>
+            </a>
+            <div class="k-nav-account">
+                <a class="k-nav-icon" href="/clientarea.php" title="Client Area">
+                    <i class="fas fa-user" aria-hidden="true"></i>
+                    <span class="sr-only">Client Area</span>
+                </a>
+                <ul class="k-dropdown">
+                                            <li><a href="/clientarea.php">Client Area</a></li>
+                        <li><a href="/clientarea.php?action=services">My Services</a></li>
+                        <li><a href="/clientarea.php?action=domains">My Domains</a></li>
+                        <li><a href="/clientarea.php?action=invoices">Invoices</a></li>
+                        <li><a href="/supporttickets.php">Support Tickets</a></li>
+                        <li><a href="/clientarea.php?action=details">My Details</a></li>
+                        <li><a href="/logout.php">Logout</a></li>
+                                    </ul>
+            </div>
+            <a class="k-btn k-nav-support d-none d-lg-inline-flex" href="/submitticket.php">Support <i class="fas fa-headset" aria-hidden="true"></i></a>
+            <button class="k-nav-toggle" type="button" aria-controls="kNavCollapse" aria-expanded="false" aria-label="Menu" data-k-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+            
+    <div class="k-page-band">
+        <div class="container">
+            <nav class="k-crumb" aria-label="breadcrumb">
+                                    <a href="/index.php">Portal Home</a><span class="sep" aria-hidden="true">&rsaquo;</span>                                    <a href="/clientarea.php">Client Area</a><span class="sep" aria-hidden="true">&rsaquo;</span>                                    <span aria-current="page">Manage Domain</span>                            </nav>
+            <h1>Manage Domain</h1>
+        </div>
+    </div>
+
+    <section id="main-body">
+        <div class="container">
+            <div class="row">
+
+                        <div class="col-12 primary-content">
+
+
+<div class="tab-content margin-bottom">
+    <div class="tab-pane fade show active" id="tabOverview">
+
+        <div class="card">
+            <div class="card-body">
+
+                <h3 class="card-title">Overview</h3>
+
+                
+                
+                
+                <div class="row mb-3">
+                    <div class="col-lg-6">
+                        <h5>Domain:</h5>
+                        <a href="http://example.com" target="_blank">example.com</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5>First Payment Amount:</h5>
+                        <span>15.00 ج.م</span>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-lg-6">
+                        <h5>Registration Date:</h5>
+                        <span>15/03/2025</span>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5>Recurring Amount:</h5>
+                        15.95 ج.م Every 1 Year/s
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-lg-6">
+                        <h5>Next Due Date:</h5>
+                        15/03/2027
+                    </div>
+                    <div class="col-lg-6">
+                        <h5>Payment Method:</h5>
+                        PayPal
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-lg-6">
+                        <h5>Status:</h5>
+                        Active
+                    </div>
+                </div>
+                
+                
+                
+                <br />
+
+                                        
+                    <h3 class="card-title">What would you like to do today?</h3>
+
+                    <ul>
+                                                    <li>
+                                <a class="tabControlLink" data-toggle="tab" href="#tabNameservers">
+                                    Change the nameservers your domain points to
+                                </a>
+                            </li>
+                                                                            <li>
+                                <a href="clientarea.php?action=domaincontacts&domainid=1">
+                                    Update the WHOIS contact information for your domain
+                                </a>
+                            </li>
+                                                                            <li>
+                                <a class="tabControlLink" data-toggle="tab" href="#tabReglock">
+                                    Change the registrar lock status for your domain
+                                </a>
+                            </li>
+                                                                            <li>
+                                <a href="#">
+                                    Renew Domain
+                                </a>
+                            </li>
+                                            </ul>
+
+                
+            </div>
+        </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabAutorenew">
+
+        <div class="card">
+            <div class="card-body">
+
+                <h3 class="card-title">Auto Renew</h3>
+
+                
+                <p>Enable auto renewal to have us automatically send you a renewal invoice before your domain expires.</p>
+
+                <h4 class="text-center mb-4">Auto Renewal Status: <span class="label label-success">Auto Renew is currently enabled for this domain</span></h4>
+
+                <form method="post" action="F:\Whmcs-template\preview-builder\build.php?action=domaindetails#tabAutorenew">
+                    <input type="hidden" name="id" value="1">
+                    <input type="hidden" name="sub" value="autorenew" />
+                                            <input type="hidden" name="autorenew" value="disable">
+                        <p class="text-center">
+                            <button type="submit" class="btn btn-lg btn-danger">
+                                Disable Auto Renew
+                            </button>
+                        </p>
+                                    </form>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabNameservers">
+
+        <div class="card">
+            <div class="card-body">
+
+                <h3 class="card-title">Nameservers</h3>
+
+                                
+                <div class="alert alert-info">
+        You can change where your domain points to here. Please be aware changes can take up to 24 hours to propagate.
+</div>
+
+                <form role="form" method="post" action="F:\Whmcs-template\preview-builder\build.php?action=domaindetails#tabNameservers">
+                    <input type="hidden" name="id" value="1" />
+                    <input type="hidden" name="sub" value="savens" />
+                    <div class="form-check">
+                        <label>
+                            <input type="radio" class="form-check-input" name="nschoice" value="default" onclick="disableFields('domnsinputs',true)" checked /> Use default nameservers
+                        </label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <label>
+                            <input type="radio" class="form-check-input" name="nschoice" value="custom" onclick="disableFields('domnsinputs',false)" /> Use custom nameservers (enter below)
+                        </label>
+                    </div>
+
+                                            <div class="form-group row">
+                            <label for="inputNs1" class="col-sm-4 col-form-label">Nameserver 1</label>
+                            <div class="col-md-7">
+                                <input type="text" name="ns1" class="form-control domnsinputs" id="inputNs1" value="ns1.example.com" />
+                            </div>
+                        </div>
+                                            <div class="form-group row">
+                            <label for="inputNs2" class="col-sm-4 col-form-label">Nameserver 2</label>
+                            <div class="col-md-7">
+                                <input type="text" name="ns2" class="form-control domnsinputs" id="inputNs2" value="ns2.example.com" />
+                            </div>
+                        </div>
+                                            <div class="form-group row">
+                            <label for="inputNs3" class="col-sm-4 col-form-label">Nameserver 3</label>
+                            <div class="col-md-7">
+                                <input type="text" name="ns3" class="form-control domnsinputs" id="inputNs3" value="" />
+                            </div>
+                        </div>
+                                            <div class="form-group row">
+                            <label for="inputNs4" class="col-sm-4 col-form-label">Nameserver 4</label>
+                            <div class="col-md-7">
+                                <input type="text" name="ns4" class="form-control domnsinputs" id="inputNs4" value="" />
+                            </div>
+                        </div>
+                                            <div class="form-group row">
+                            <label for="inputNs5" class="col-sm-4 col-form-label">Nameserver 5</label>
+                            <div class="col-md-7">
+                                <input type="text" name="ns5" class="form-control domnsinputs" id="inputNs5" value="" />
+                            </div>
+                        </div>
+                    
+                    <div class="row">
+                        <div class="col-sm-8 offset-sm-4">
+                            <button type="submit" class="btn btn-primary">
+                                Change Nameservers
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabReglock">
+
+        <div class="card">
+            <div class="card-body">
+
+                <h3 class="card-title">Registrar Lock</h3>
+
+                
+                <div class="alert alert-info">
+        Lock your domain to prevent it from being transferred away without your authorization.
+</div>
+
+                <br />
+
+                <h2 class="text-center">Registrar Lock Status: <span class="label label-success">Auto Renew is currently enabled for this domain</span></h2>
+
+                <br />
+                <br />
+
+                <form method="post" action="F:\Whmcs-template\preview-builder\build.php?action=domaindetails#tabReglock">
+                    <input type="hidden" name="id" value="1">
+                    <input type="hidden" name="sub" value="savereglock" />
+                                            <p class="text-center">
+                            <button type="submit" class="btn btn-lg btn-danger">
+                                Disable Registrar Lock
+                            </button>
+                        </p>
+                                    </form>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabRelease">
+
+        <div class="card">
+            <div class="card-body">
+
+                <h3 class="card-title">Release Domain</h3>
+
+                
+                <div class="alert alert-info">
+        Enter a new TAG here to move your domain to a different registrar
+</div>
+
+                <form role="form" method="post" action="F:\Whmcs-template\preview-builder\build.php?action=domaindetails#tabRelease">
+                    <input type="hidden" name="sub" value="releasedomain">
+                    <input type="hidden" name="id" value="1">
+
+                    <div class="form-group row">
+                        <label for="inputReleaseTag" class="col-4 col-form-label">New Registrar Tag</label>
+                        <div class="col-6 col-sm-5">
+                            <input type="text" class="form-control" id="inputReleaseTag" name="transtag" />
+                        </div>
+                    </div>
+
+                    <p class="text-center">
+                        <button type="submit" class="btn btn-primary">
+                            Release Domain
+                        </button>
+                    </p>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabAddons">
+
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Addons</h3>
+
+                <p>You have the following addons available for this domain...</p>
+
+                <hr>
+
+                
+                
+                
+                <hr>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+            </div>
+                            <div class="clearfix"></div>
+        </div>
+    </section>
+
+    <footer id="footer" class="k-footer">
+    <div class="container">
+        <div class="k-footer-grid">
+            <div>
+                <a class="k-footer-logo" href="/index.php"><img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="200" height="77"></a>
+                <p>We are a registered Egyptian company based in Cairo, offering complete digital solutions that help you reach your goals professionally. We specialise in designing innovative websites that meet all your needs.</p>
+                <p><strong>Tax ID: 107-241-769</strong></p>
+                <ul class="k-social">
+                    <li><a href="https://www.facebook.com/1katechs" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.instagram.com/ka.techs/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://x.com/KA_TECHS" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://www.youtube.com/@KATECHS-j9h" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@ka.techs" target="_blank" rel="noreferrer" aria-label="TikTok"><svg width="14" height="14" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3v178.8A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/hosting.php">Domains & Hosting</a></li>
+                    <li><a href="/emails.php">Business Email</a></li>
+                    <li><a href="/services.php">Websites</a></li>
+                    <li><a href="/seo.php">Search engine optimisation (SEO)</a></li>
+                    <li><a href="/app-development.php">Mobile apps</a></li>
+                    <li><a href="/digital-marketing.php">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Useful links</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/index.php">Home</a></li>
+                    <li><a href="/about-us.php">About us</a></li>
+                    <li><a href="/contact.php">Contact us</a></li>
+                    <li><a href="/privacy-policy.php">Terms & conditions</a></li>
+                    <li><a href="/jobs.php">Careers</a></li>
+                    <li><a href="/clientarea.php">Client area</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get in touch</h3>
+                <ul class="k-footer-info">
+                    <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span><a href="https://wa.me/201555085828" target="_blank" rel="noreferrer" dir="ltr">+201555085828</a></li>
+                    <li><i class="fas fa-envelope" aria-hidden="true"></i><span>Sales</span><a href="mailto:sales@katechs.com">sales@katechs.com</a></li>
+                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Address</span>Office RO1, Plus Mall Al Mostathmerin, Fifth Settlement, Cairo, Egypt</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="k-footer-shape" aria-hidden="true">
+        <img src="/templates/katechs/images/footer-shape-one.png" alt="" width="270" height="235">
+        <img src="/templates/katechs/images/footer-shape-two.png" alt="" width="270" height="235">
+    </div>
+</footer>
+<div class="k-footer-bar">
+    <div class="container">
+        <p>© 2011-2026 Konoz Al Jeel for Advanced Technology (KATECHS). All rights reserved.</p>
+            </div>
+</div>
+<a href="https://wa.me/201555085828" class="k-whatsapp" target="_blank" rel="noreferrer" aria-label="Chat with us on WhatsApp">
+    <img src="/templates/katechs/images/whatsapp.png" alt="" aria-hidden="true" width="56" height="56">
+</a>
+
+    <div id="fullpage-overlay" class="w-hidden">
+        <div class="outer-wrapper">
+            <div class="inner-wrapper">
+                <img src="/assets/img/overlay-spinner.svg" alt="">
+                <br>
+                <span class="msg"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal system-modal fade" id="modalAjax" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only">Close</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    Loading...
+                </div>
+                <div class="modal-footer">
+                    <div class="float-left loader">
+                        <i class="fas fa-circle-notch fa-spin"></i>
+                        Loading...
+                    </div>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        Close
+                    </button>
+                    <button type="button" class="btn btn-primary modal-submit">
+                        Submit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <form action="#" id="frmGeneratePassword">
+    <div class="modal fade" id="modalGeneratePassword">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h4 class="modal-title">
+                        Generate Password
+                    </h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger w-hidden" id="generatePwLengthError">
+                        Must be a number between 8 and 64
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwLength" class="col-sm-4 col-form-label">Password Length</label>
+                        <div class="col-sm-8">
+                            <input type="number" min="8" max="64" value="12" step="1" class="form-control input-inline input-inline-100" id="inputGeneratePasswordLength">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwOutput" class="col-sm-4 col-form-label">Generated Password</label>
+                        <div class="col-sm-8">
+                            <input type="text" class="form-control" id="inputGeneratePasswordOutput">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-8 offset-sm-4">
+                            <button type="submit" class="btn btn-default btn-sm">
+                                <i class="fas fa-plus fa-fw"></i>
+                                Generate new password
+                            </button>
+                            <button type="button" class="btn btn-default btn-sm copy-to-clipboard" data-clipboard-target="#inputGeneratePasswordOutput">
+                                <img src="/assets/img/clippy.svg" alt="Copy to clipboard" width="15">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        Close
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btnGeneratePasswordInsert" data-clipboard-target="#inputGeneratePasswordOutput">
+                        Copy to clipboard and Insert
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+    <script src="/templates/katechs/js/katechs.js?v=preview"></script>
+    
+
+</body>
+</html>

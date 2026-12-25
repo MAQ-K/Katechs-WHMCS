@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Manage Product - Knoz Tech</title>
+        <!-- Styling: Twenty-One (mirrored for right-to-left languages) + the Katechs design system -->
+<link rel="icon" type="image/png" href="/templates/katechs/images/favicon.png">
+<link href="/templates/katechs/css/all-rtl.min.css?v=preview" rel="stylesheet">
+<link href="/templates/katechs/css/theme-rtl.min.css?v=preview" rel="stylesheet">
+<link href="/assets/css/fontawesome-all.min.css" rel="stylesheet">
+<link href="/templates/katechs/css/katechs.css?v=preview" rel="stylesheet">
+
+<script>
+    var csrfToken = 'preview',
+        markdownGuide = 'دليل التنسيق',
+        locale = 'en',
+        saved = 'تم الحفظ',
+        saving = 'جارٍ الحفظ',
+        whmcsBaseUrl = "";
+    </script>
+<script src="/templates/twenty-one/js/scripts.min.js?v=preview"></script>
+
+    
+</head>
+<body class="k-body primary-bg-color k-tpl-clientareaproductdetails k-loggedin" data-phone-cc-input="0">
+        
+
+    <header id="header" class="k-nav" data-k-nav>
+    <div class="container k-nav-inner">
+        <a class="k-nav-brand" href="/index.php">
+            <img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="180" height="69">
+        </a>
+
+        <div class="k-nav-collapse" id="kNavCollapse">
+            <ul class="k-nav-menu">
+                <li><a href="/about-us.php">عن الشركة</a></li>
+                <li><a href="/hosting.php">دومين و استضافة</a></li>
+                <li><a href="/emails.php">بريد إلكتروني</a></li>
+                <li>
+                    <a href="/services.php">مواقع ويب<i class="fas fa-chevron-down k-caret" aria-hidden="true"></i></a>
+                    <ul class="k-dropdown">
+                        <li><a href="/services.php">كل خدمات المواقع</a></li>
+                        <li><a href="/custom-website.php">موقع مخصص</a></li>
+                        <li><a href="/wordpress.php">ووردبريس</a></li>
+                        <li><a href="/online-store.php">متجر إلكتروني مخصص</a></li>
+                        <li><a href="/services.php#type-4">استشارات وتحسين</a></li>
+                    </ul>
+                </li>
+                <li><a href="/app-development.php">تطبيقات الموبايل</a></li>
+                <li><a href="/seo.php">سيو</a></li>
+                <li><a href="/digital-marketing.php">تسويق إلكتروني</a></li>
+            </ul>
+            <div class="k-nav-support-wrap d-lg-none">
+                <a class="k-btn k-nav-support" href="/submitticket.php">الدعم الفني <i class="fas fa-headset" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="k-nav-tools">
+                                                                                                            <a class="k-nav-icon k-nav-lang" href="//clientarea.php?language=english" title="English" lang="en">EN</a>
+                                                            <a class="k-nav-icon" href="/cart.php?a=view" title="سلة التسوق">
+                <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                <span id="cartItemCount" class="k-count">0</span>
+                <span class="sr-only">سلة التسوق</span>
+            </a>
+            <div class="k-nav-account">
+                <a class="k-nav-icon" href="/clientarea.php" title="منطقة العملاء">
+                    <i class="fas fa-user" aria-hidden="true"></i>
+                    <span class="sr-only">منطقة العملاء</span>
+                </a>
+                <ul class="k-dropdown">
+                                            <li><a href="/clientarea.php">منطقة العملاء</a></li>
+                        <li><a href="/clientarea.php?action=services">خدماتي</a></li>
+                        <li><a href="/clientarea.php?action=domains">نطاقاتي</a></li>
+                        <li><a href="/clientarea.php?action=invoices">الفواتير</a></li>
+                        <li><a href="/supporttickets.php">تذاكر الدعم</a></li>
+                        <li><a href="/clientarea.php?action=details">بيانات الحساب</a></li>
+                        <li><a href="/logout.php">تسجيل الخروج</a></li>
+                                    </ul>
+            </div>
+            <a class="k-btn k-nav-support d-none d-lg-inline-flex" href="/submitticket.php">الدعم الفني <i class="fas fa-headset" aria-hidden="true"></i></a>
+            <button class="k-nav-toggle" type="button" aria-controls="kNavCollapse" aria-expanded="false" aria-label="القائمة" data-k-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+            
+    <div class="k-page-band">
+        <div class="container">
+            <nav class="k-crumb" aria-label="breadcrumb">
+                                    <a href="/index.php">Portal Home</a><span class="sep" aria-hidden="true">&lsaquo;</span>                                    <a href="/clientarea.php">Client Area</a><span class="sep" aria-hidden="true">&lsaquo;</span>                                    <span aria-current="page">Manage Product</span>                            </nav>
+            <h1>Manage Product</h1>
+        </div>
+    </div>
+
+    <section id="main-body">
+        <div class="container">
+            <div class="row">
+
+                        <div class="col-12 primary-content">
+
+
+
+<div class="tab-content margin-bottom">
+    <div class="tab-pane fade show active" role="tabpanel" id="tabOverview">
+        
+        <div class="card">
+            <div class="card-body">
+
+                <div class="product-details">
+
+                    <div class="row">
+                        <div class="col-md-6">
+
+                            <div class="product-status product-status-active mb-3">
+                                <div class="product-icon text-center">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fas fa-hdd fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                    <h3>Silver hosting</h3>
+                                    <h4>Shared Hosting</h4>
+                                </div>
+                                <div class="product-status-text">
+                                    Active
+                                </div>
+                            </div>
+
+                                                            <div class="row product-actions-wrapper">
+                                                                            <div class="col-12">
+                                            <a href="upgrade.php?type=package&amp;id=1" class="btn btn-block btn-success">
+                                                <i class="fas fa-level-up"></i>
+                                                Upgrade
+                                            </a>
+                                        </div>
+                                                                                                                                                    <div class="col-12">
+                                            <a href="clientarea.php?action=cancel&amp;id=1" class="btn btn-block btn-danger ">
+                                                <i class="fas fa-ban"></i>
+                                                                                                    Request Cancellation
+                                                                                            </a>
+                                        </div>
+                                                                    </div>
+                            
+                        </div>
+                        <div class="col-md-6 text-center">
+
+                            <h4>Registration Date</h4>
+                            15/03/2026
+
+                            
+                                                            <h4>Recurring Amount</h4>
+                                52.95 ج.م
+                            
+                            
+                            <h4>Billing Cycle</h4>
+                            Annually
+
+                            <h4>Next Due Date</h4>
+                            15/03/2027
+
+                            <h4>Payment Method</h4>
+                            PayPal
+
+                            
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+            
+            
+                <ul class="nav nav-tabs responsive-tabs-sm">
+                                            <li class="nav-item">
+                            <a href="#domain" data-toggle="tab" class="nav-link active"><i class="fas fa-globe fa-fw"></i> Hosting Information</a>
+                        </li>
+                                                                                                                            <li class="nav-item">
+                            <a href="#resourceusage" data-toggle="tab" class="nav-link"><i class="fas fa-inbox fa-fw"></i> Resource Usage</a>
+                        </li>
+                                    </ul>
+                <div class="responsive-tabs-sm-connector"><div class="channel"></div><div class="bottom-border"></div></div>
+                <div class="tab-content bg-white product-details-tab-container">
+                                            <div class="tab-pane fade show active text-center" role="tabpanel" id="domain">
+                                                                                                <div class="row">
+                                        <div class="col-sm-5 text-right">
+                                            <strong>Domain</strong>
+                                        </div>
+                                        <div class="col-sm-7 text-left">
+                                            example.com
+                                        </div>
+                                    </div>
+                                                                                                    <div class="row">
+                                        <div class="col-sm-5 text-right">
+                                            <strong>Username</strong>
+                                        </div>
+                                        <div class="col-sm-7 text-left">
+                                            exampleco
+                                        </div>
+                                    </div>
+                                                                                                    <div class="row">
+                                        <div class="col-sm-5 text-right">
+                                            <strong>Server</strong>
+                                        </div>
+                                        <div class="col-sm-7 text-left">
+                                            server1.example.com
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-sm-5 text-right">
+                                            <strong>IP Address</strong>
+                                        </div>
+                                        <div class="col-sm-7 text-left">
+                                            192.0.2.10
+                                        </div>
+                                    </div>
+                                                                            <div class="row">
+                                            <div class="col-sm-5 text-right">
+                                                <strong>Nameservers</strong>
+                                            </div>
+                                            <div class="col-sm-7 text-left">
+                                                ns1.example.com ()<br />                                                ns2.example.com ()<br />                                                                                                                                                                                            </div>
+                                        </div>
+                                                                                                                                    <br>
+                                <p>
+                                    <a href="http://example.com" class="btn btn-default" target="_blank">Visit Website</a>
+                                                                    </p>
+                                                                                </div>
+                                                                                                                                                    <div class="tab-pane fade text-center" role="tabpanel" id="resourceusage">
+                            <div class="row">
+                                <div class="col-sm-10 offset-sm-1">
+                                    <div class="row">
+                                        <div class="col-sm-6">
+                                            <h4>Disk Space</h4>
+                                            <input type="text" value="23" class="dial-usage" data-width="100" data-height="100" data-min="0" data-readOnly="true" />
+                                            <p>1200MB / 5120MB</p>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <h4>Bandwidth</h4>
+                                            <input type="text" value="15" class="dial-usage" data-width="100" data-height="100" data-min="0" data-readOnly="true" />
+                                            <p>800MB / 5120MB</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted mb-0">Last Updated: 24/12/2026</p>
+                            <script src="/assets/js/jquery.knob.js"></script>
+                            <script>
+                                jQuery(function() {
+                                    jQuery(".dial-usage").knob({
+                                        'format': function(v) {
+                                            alert(v);
+                                        }
+                                    });
+                                });
+                            </script>
+                        </div>
+
+                                    </div>
+            
+        
+    </div>
+    <div class="tab-pane fade" role="tabpanel" id="tabDownloads">
+
+        <h3>Downloads</h3>
+
+        <div class="alert alert-info text-center">
+        The following downloads are available for this product
+</div>
+
+        <div class="row">
+                    </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabAddons">
+
+        <h3>Addons</h3>
+
+        
+        <div class="row">
+                    </div>
+
+    </div>
+    <div class="tab-pane fade" id="tabChangepw">
+
+        <div class="card">
+            <div class="card-body">
+                <h3 class="card-title">Change Password</h3>
+
+                
+                <form class="using-password-strength" method="post" action="F:\Whmcs-template/preview-builder/build.php?action=productdetails#tabChangepw" role="form">
+                    <input type="hidden" name="id" value="1" />
+                    <input type="hidden" name="modulechangepassword" value="true" />
+
+                    <div id="newPassword1" class="form-group row has-feedback">
+                        <label for="inputNewPassword1" class="col-xl-4 col-form-label">New Password</label>
+                        <div class="col-xl-5">
+                            <input type="password" class="form-control" id="inputNewPassword1" name="newpw" autocomplete="off" />
+                            <br />
+
+<div class="progress mb-3" id="passwordStrengthBar">
+    <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <span class="sr-only">Password Strength: 0%</span>
+    </div>
+</div>
+
+
+<script>
+    jQuery("#inputNewPassword1").keyup(function() {
+        var pwStrengthErrorThreshold = 50,
+            pwStrengthWarningThreshold = 75,
+            progressBar = jQuery("#passwordStrengthBar .progress-bar"),
+            pw = jQuery("#inputNewPassword1").val(),
+            pwlength = (pw.length);
+        if (pwlength > 5) {
+            pwlength = 5;
+        }
+        var numnumeric = pw.replace(/[0-9]/g,""),
+            numeric = (pw.length - numnumeric.length);
+        if (numeric > 3) {
+            numeric = 3;
+        }
+        var symbols = pw.replace(/\W/g,""),
+            numsymbols = (pw.length-symbols.length);
+        if (numsymbols > 3) {
+            numsymbols = 3;
+        }
+        var numupper = pw.replace(/[A-Z]/g,""),
+            upper = (pw.length - numupper.length);
+        if (upper > 3) {
+            upper = 3;
+        }
+        var pwstrength = ((pwlength * 10) - 20) + (numeric * 10) + (numsymbols * 15) + (upper * 10);
+        if (pwstrength < 0) {
+            pwstrength = 0;
+        }
+        if (pwstrength > 100) {
+            pwstrength = 100;
+        }
+
+        jQuery(this).removeClass('is-invalid is-warning is-valid');
+        progressBar.removeClass("bg-danger bg-warning bg-success").css("width", pwstrength + "%").attr('aria-valuenow', pwstrength);
+        jQuery("#passwordStrengthBar .progress-bar .sr-only").html('Password Strength: ' + pwstrength + '%');
+        if (pwstrength < pwStrengthErrorThreshold) {
+            jQuery(this).addClass('is-invalid');
+            progressBar.addClass("bg-danger");
+        } else if (pwstrength < pwStrengthWarningThreshold) {
+            jQuery(this).addClass('is-warning');
+            progressBar.addClass("bg-warning");
+        } else {
+            jQuery(this).addClass('is-valid');
+            progressBar.addClass("bg-success");
+        }
+        validatePassword2();
+});
+
+function validatePassword2() {
+    var password1 = jQuery("#inputNewPassword1").val(),
+        password2Input = jQuery("#inputNewPassword2"),
+        password2 = password2Input.val();
+
+    if (password2 && password1 !== password2) {
+        password2Input.removeClass('is-valid')
+            .addClass('is-invalid');
+        jQuery("#inputNewPassword2Msg").html(
+            '<p class="form-text text-muted" id="nonMatchingPasswordResult">The passwords entered do not match</p>'
+        );
+                    jQuery('input[type="submit"]').attr('disabled', 'disabled');
+            } else {
+        if (password2) {
+            password2Input.removeClass('is-invalid')
+                .addClass('is-valid');
+            jQuery('.primary-content input[type="submit"]').removeAttr('disabled');        } else {
+            password2Input.removeClass('is-valid is-invalid');
+        }
+        jQuery("#inputNewPassword2Msg").html('');
+    }
+}
+
+    jQuery(document).ready(function() {
+                jQuery('.using-password-strength input[type="submit"]').attr('disabled', 'disabled');
+                jQuery("#inputNewPassword2").keyup(function() {
+            validatePassword2();
+        });
+    });
+</script>
+                        </div>
+                        <div class="col-xl-3">
+                            <button type="button" class="btn btn-default btn-block generate-password" data-targetfields="inputNewPassword1,inputNewPassword2">
+                                إنشاء كلمة مرور
+                            </button>
+                        </div>
+                    </div>
+                    <div id="newPassword2" class="form-group row has-feedback">
+                        <label for="inputNewPassword2" class="col-xl-4 col-form-label">Confirm New Password</label>
+                        <div class="col-xl-5">
+                            <input type="password" class="form-control" id="inputNewPassword2" name="confirmpw" autocomplete="off" />
+                            <div id="inputNewPassword2Msg">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <div class="offset-xl-4 col-xl-6">
+                            <input class="btn btn-primary" type="submit" value="Save Changes" />
+                            <input class="btn" type="reset" value="Cancel" />
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+            </div>
+            </div>
+                            <div class="clearfix"></div>
+        </div>
+    </section>
+
+    <footer id="footer" class="k-footer">
+    <div class="container">
+        <div class="k-footer-grid">
+            <div>
+                <a class="k-footer-logo" href="/index.php"><img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="200" height="77"></a>
+                <p>نحن شركة مصريه رسمية بالقاهره نقدم حلولًا رقمية متكاملة تساعدك على الوصول إلى أهدافك بكل احترافية. نحن متخصصون في تصميم مواقع إلكترونية مبتكرة تلبي جميع احتياجاتك</p>
+                <p><strong>الرقم الضريبي: 107-241-769</strong></p>
+                <ul class="k-social">
+                    <li><a href="https://www.facebook.com/1katechs" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.instagram.com/ka.techs/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://x.com/KA_TECHS" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://www.youtube.com/@KATECHS-j9h" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@ka.techs" target="_blank" rel="noreferrer" aria-label="TikTok"><svg width="14" height="14" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3v178.8A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>الخدمات</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/hosting.php">دومين و استضافة</a></li>
+                    <li><a href="/emails.php">بريد إلكتروني</a></li>
+                    <li><a href="/services.php">مواقع ويب</a></li>
+                    <li><a href="/seo.php">تحسين محركات البحث سيو</a></li>
+                    <li><a href="/app-development.php">تطبيقات الجوال</a></li>
+                    <li><a href="/digital-marketing.php">تسويق إلكتروني</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>روابط هامة</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/index.php">الرئيسيه</a></li>
+                    <li><a href="/about-us.php">من نحن</a></li>
+                    <li><a href="/contact.php">اتصل بنا</a></li>
+                    <li><a href="/privacy-policy.php">الشروط والاحكام</a></li>
+                    <li><a href="/jobs.php">التوظيف</a></li>
+                    <li><a href="/clientarea.php">منطقة العملاء</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>تواصل</h3>
+                <ul class="k-footer-info">
+                    <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span>واتساب</span><a href="https://wa.me/201555085828" target="_blank" rel="noreferrer" dir="ltr">+201555085828</a></li>
+                    <li><i class="fas fa-envelope" aria-hidden="true"></i><span>مبيعات</span><a href="mailto:sales@katechs.com">sales@katechs.com</a></li>
+                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>العنوان</span>مصر - القاهره - التجمع الخامس - بلس مول المستثمرين - مكتب RO1</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="k-footer-shape" aria-hidden="true">
+        <img src="/templates/katechs/images/footer-shape-one.png" alt="" width="270" height="235">
+        <img src="/templates/katechs/images/footer-shape-two.png" alt="" width="270" height="235">
+    </div>
+</footer>
+<div class="k-footer-bar">
+    <div class="container">
+        <p>جميع الحقوق محفوظة لـ كنوز الجيل للتكنولوجيا المتطورة (KATECHS) © 2011-2026</p>
+            </div>
+</div>
+<a href="https://wa.me/201555085828" class="k-whatsapp" target="_blank" rel="noreferrer" aria-label="تواصل معنا عبر واتساب">
+    <img src="/templates/katechs/images/whatsapp.png" alt="" aria-hidden="true" width="56" height="56">
+</a>
+
+    <div id="fullpage-overlay" class="w-hidden">
+        <div class="outer-wrapper">
+            <div class="inner-wrapper">
+                <img src="/assets/img/overlay-spinner.svg" alt="">
+                <br>
+                <span class="msg"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal system-modal fade" id="modalAjax" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only">إغلاق</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    جارٍ التحميل...
+                </div>
+                <div class="modal-footer">
+                    <div class="float-left loader">
+                        <i class="fas fa-circle-notch fa-spin"></i>
+                        جارٍ التحميل...
+                    </div>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        إغلاق
+                    </button>
+                    <button type="button" class="btn btn-primary modal-submit">
+                        إرسال
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <form action="#" id="frmGeneratePassword">
+    <div class="modal fade" id="modalGeneratePassword">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h4 class="modal-title">
+                        إنشاء كلمة مرور
+                    </h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger w-hidden" id="generatePwLengthError">
+                        يجب أن يكون الطول بين 8 و64
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwLength" class="col-sm-4 col-form-label">طول كلمة المرور</label>
+                        <div class="col-sm-8">
+                            <input type="number" min="8" max="64" value="12" step="1" class="form-control input-inline input-inline-100" id="inputGeneratePasswordLength">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwOutput" class="col-sm-4 col-form-label">Generated Password</label>
+                        <div class="col-sm-8">
+                            <input type="text" class="form-control" id="inputGeneratePasswordOutput">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-8 offset-sm-4">
+                            <button type="submit" class="btn btn-default btn-sm">
+                                <i class="fas fa-plus fa-fw"></i>
+                                إنشاء جديدة
+                            </button>
+                            <button type="button" class="btn btn-default btn-sm copy-to-clipboard" data-clipboard-target="#inputGeneratePasswordOutput">
+                                <img src="/assets/img/clippy.svg" alt="Copy to clipboard" width="15">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        إغلاق
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btnGeneratePasswordInsert" data-clipboard-target="#inputGeneratePasswordOutput">
+                        نسخ وإدراج
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+    <script src="/templates/katechs/js/katechs.js?v=preview"></script>
+    
+
+</body>
+</html>

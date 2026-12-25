@@ -1,0 +1,38 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "hostx",
+    "license": "proprietary",
+    "category": "other",
+    "description": {
+      "name": "Hostx",
+      "tagline": "HostX WHMCS Web Hosting Template is a game-changing WHMCS theme.",
+      "long": "",
+      "features": [
+        "Create Your Custom Pages",
+        "Create Own blocks with the help of builder",
+        "Choose from multiple color schemes",
+        "Add Discount to products according to billing cycle",
+        "Based on child theme",
+        "20+ Prebuild pages",
+        "Create your own menu",
+        "Product group assigner to page"
+      ]
+    },
+    "logo": {
+      "filename": "logo.png"
+    },
+    "support": {
+      "homepage": "https:\/\/www.whmcsglobalservices.com\/", 
+      "learn_more": "https:\/\/www.whmcsglobalservices.com\/web-hosting-themes-templates\/hostx\/", 
+      "email": "support@whmcsglobalservices.com", 
+      "support_url": "https:\/\/www.whmcsglobalservices.com\/contact-us\/",
+      "docs_url": "https:\/\/members.whmcsglobalservices.com\/knowledgebase\/108\/Hostx-Web-Hosting-theme\/"
+    },
+    "authors": [
+      {
+        "name": "WHMCS GLOBAL SERVICES",
+        "homepage": "https:\/\/www.whmcsglobalservices.com\/"
+      }
+    ]
+  }

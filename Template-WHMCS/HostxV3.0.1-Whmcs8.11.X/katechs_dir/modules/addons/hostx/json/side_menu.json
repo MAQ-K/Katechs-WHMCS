@@ -1,0 +1,379 @@
+[{
+    "icon" : "fa-desktop",
+    "name" : "Home",
+    "url" : "clientarea.php",
+    "sort_order" : "1",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "0",
+    "url_type" : "0"
+},{
+    "icon" : "fa-shopping-cart",
+    "name" : "Order",
+    "url" : "cart.php",
+    "sort_order" : "3",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "0",
+    "url_type" : "2"
+},{
+    "icon" : "fa-cogs",
+    "name" : "Services",
+    "url" : "javascript:;",
+    "sort_order" : "3",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-cogs",
+    "name" : "My Services",
+    "url" : "clientarea.php?action=products",
+    "sort_order" : "4",
+    "status" : "1",
+    "parent_id" : "3",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-plus-square",
+    "name" : "View Available Addons",
+    "url" : "cart.php?gid=addons",
+    "sort_order" : "5",
+    "status" : "1",
+    "parent_id" : "3",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-user",
+    "name" : "Account Details",
+    "url" : "javascript:;",
+    "sort_order" : "2",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-user",
+    "name" : "Edit Account Details",
+    "url" : "clientarea.php?action=details",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-id-card",
+    "name" : "Credit Card Details",
+    "url" : "clientarea.php?action=creditcard",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-user-plus",
+    "name" : "Contacts",
+    "url" : "clientarea.php?action=contacts",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-key",
+    "name" : "Change Password",
+    "url" : "clientarea.php?action=changepw",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-lock",
+    "name" : "Change Security Question",
+    "url" : "clientarea.php?action=security",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-inbox",
+    "name" : "Email History",
+    "url" : "clientarea.php?action=emails",
+    "sort_order" : "6",
+    "status" : "1",
+    "parent_id" : "6",
+    "show_type" : "2",
+    "url_type" : "2"
+},{
+    "icon" : "fa-globe",
+    "name" : "Domains",
+    "url" : "javascript:;",
+    "sort_order" : "7",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-globe",
+    "name" : "Domains",
+    "url" : "clientarea.php?action=domains",
+    "sort_order" : "8",
+    "status" : "1",
+    "parent_id" : "13",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-registered",
+    "name" : "Register Domain",
+    "url" : "cart.php?a=add&domain=register",
+    "sort_order" : "9",
+    "status" : "1",
+    "parent_id" : "13",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-exchange",
+    "name" : "Transfer Domain",
+    "url" : "cart.php?a=add&domain=transfer",
+    "sort_order" : "10",
+    "status" : "1",
+    "parent_id" : "13",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-life-ring",
+    "name" : "Support",
+    "url" : "javascript:;",
+    "sort_order" : "11",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-thumbs-up",
+    "name" : "Tickets",
+    "url" : "supporttickets.php",
+    "sort_order" : "12",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-envelope",
+    "name" : "Contact Us",
+    "url" : "contact.php",
+    "sort_order" : "13",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-bullhorn",
+    "name" : "Announcements",
+    "url" : "index.php?rp=/announcements",
+    "sort_order" : "14",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-book",
+    "name" : "Knowledgebase",
+    "url" : "index.php?rp=/knowledgebase",
+    "sort_order" : "15",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-download",
+    "name" : "Downloads",
+    "url" : "downloads.php",
+    "sort_order" : "16",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-wifi",
+    "name" : "Network Status",
+    "url" : "serverstatus.php",
+    "sort_order" : "17",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-handshake",
+    "name" : "Affiliates",
+    "url" : "affiliates.php",
+    "sort_order" : "18",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-comments",
+    "name" : "Open Ticket",
+    "url" : "submitticket.php",
+    "sort_order" : "19",
+    "status" : "1",
+    "parent_id" : "17",
+    "show_type" : "0",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-university",
+    "name" : "Billing",
+    "url" : "javascript:;",
+    "sort_order" : "20",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-credit-card",
+    "name" : "Invoices",
+    "url" : "clientarea.php?action=invoices",
+    "sort_order" : "21",
+    "status" : "1",
+    "parent_id" : "26",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-quote-left",
+    "name" : "My Quotes",
+    "url" : "clientarea.php?action=quotes",
+    "sort_order" : "22",
+    "status" : "1",
+    "parent_id" : "26",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-credit-card",
+    "name" : "Mass Payment",
+    "url" : "clientarea.php?action=masspay&all=true",
+    "sort_order" : "23",
+    "status" : "1",
+    "parent_id" : "26",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-money-bill",
+    "name" : "Add Funds",
+    "url" : "clientarea.php?action=addfunds",
+    "sort_order" : "24",
+    "status" : "1",
+    "parent_id" : "26",
+    "show_type" : "2",
+    "url_type" : "2"
+},
+{
+    "icon" : "fa-envelope",
+    "name" : "Contact Us",
+    "url" : "contact.php",
+    "sort_order" : "25",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-bullhorn",
+    "name" : "Announcements",
+    "url" : "index.php?rp=/announcements",
+    "sort_order" : "26",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-book",
+    "name" : "Knowledgebase",
+    "url" : "index.php?rp=/knowledgebase",
+    "sort_order" : "27",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-download",
+    "name" : "Downloads",
+    "url" : "downloads.php",
+    "sort_order" : "28",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-handshake",
+    "name" : "Affiliates",
+    "url" : "affiliates.php",
+    "sort_order" : "29",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-comments",
+    "name" : "Open Ticket",
+    "url" : "submitticket.php",
+    "sort_order" : "30",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-registered",
+    "name" : "Register Domain",
+    "url" : "cart.php?a=add&domain=register",
+    "sort_order" : "31",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-exchange",
+    "name" : "Transfer Domain",
+    "url" : "cart.php?a=add&domain=transfer",
+    "sort_order" : "32",
+    "status" : "1",
+    "parent_id" : "",
+    "show_type" : "1",
+    "url_type" : "0"
+},
+{
+    "icon" : "fa-sign-out",
+    "name" : "Logout",
+    "url" : "logout.php",
+    "sort_order" : "33",
+    "status" : "1",
+    "parent_id" : "0",
+    "show_type" : "2",
+    "url_type" : "2"
+}]

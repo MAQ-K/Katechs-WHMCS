@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>View Ticket - Knoz Tech</title>
+        <!-- Styling: Twenty-One (mirrored for right-to-left languages) + the Katechs design system -->
+<link rel="icon" type="image/png" href="/templates/katechs/images/favicon.png">
+<link href="/templates/katechs/css/all-rtl.min.css?v=preview" rel="stylesheet">
+<link href="/templates/katechs/css/theme-rtl.min.css?v=preview" rel="stylesheet">
+<link href="/assets/css/fontawesome-all.min.css" rel="stylesheet">
+<link href="/templates/katechs/css/katechs.css?v=preview" rel="stylesheet">
+
+<script>
+    var csrfToken = 'preview',
+        markdownGuide = 'دليل التنسيق',
+        locale = 'en',
+        saved = 'تم الحفظ',
+        saving = 'جارٍ الحفظ',
+        whmcsBaseUrl = "";
+    </script>
+<script src="/templates/twenty-one/js/scripts.min.js?v=preview"></script>
+
+    
+</head>
+<body class="k-body primary-bg-color k-tpl-viewticket k-loggedin" data-phone-cc-input="0">
+        
+
+    <header id="header" class="k-nav" data-k-nav>
+    <div class="container k-nav-inner">
+        <a class="k-nav-brand" href="/index.php">
+            <img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="180" height="69">
+        </a>
+
+        <div class="k-nav-collapse" id="kNavCollapse">
+            <ul class="k-nav-menu">
+                <li><a href="/about-us.php">عن الشركة</a></li>
+                <li><a href="/hosting.php">دومين و استضافة</a></li>
+                <li><a href="/emails.php">بريد إلكتروني</a></li>
+                <li>
+                    <a href="/services.php">مواقع ويب<i class="fas fa-chevron-down k-caret" aria-hidden="true"></i></a>
+                    <ul class="k-dropdown">
+                        <li><a href="/services.php">كل خدمات المواقع</a></li>
+                        <li><a href="/custom-website.php">موقع مخصص</a></li>
+                        <li><a href="/wordpress.php">ووردبريس</a></li>
+                        <li><a href="/online-store.php">متجر إلكتروني مخصص</a></li>
+                        <li><a href="/services.php#type-4">استشارات وتحسين</a></li>
+                    </ul>
+                </li>
+                <li><a href="/app-development.php">تطبيقات الموبايل</a></li>
+                <li><a href="/seo.php">سيو</a></li>
+                <li><a href="/digital-marketing.php">تسويق إلكتروني</a></li>
+            </ul>
+            <div class="k-nav-support-wrap d-lg-none">
+                <a class="k-btn k-nav-support" href="/submitticket.php">الدعم الفني <i class="fas fa-headset" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="k-nav-tools">
+                                                                                                            <a class="k-nav-icon k-nav-lang" href="//viewticket.php?language=english" title="English" lang="en">EN</a>
+                                                            <a class="k-nav-icon" href="/cart.php?a=view" title="سلة التسوق">
+                <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                <span id="cartItemCount" class="k-count">0</span>
+                <span class="sr-only">سلة التسوق</span>
+            </a>
+            <div class="k-nav-account">
+                <a class="k-nav-icon" href="/clientarea.php" title="منطقة العملاء">
+                    <i class="fas fa-user" aria-hidden="true"></i>
+                    <span class="sr-only">منطقة العملاء</span>
+                </a>
+                <ul class="k-dropdown">
+                                            <li><a href="/clientarea.php">منطقة العملاء</a></li>
+                        <li><a href="/clientarea.php?action=services">خدماتي</a></li>
+                        <li><a href="/clientarea.php?action=domains">نطاقاتي</a></li>
+                        <li><a href="/clientarea.php?action=invoices">الفواتير</a></li>
+                        <li><a href="/supporttickets.php">تذاكر الدعم</a></li>
+                        <li><a href="/clientarea.php?action=details">بيانات الحساب</a></li>
+                        <li><a href="/logout.php">تسجيل الخروج</a></li>
+                                    </ul>
+            </div>
+            <a class="k-btn k-nav-support d-none d-lg-inline-flex" href="/submitticket.php">الدعم الفني <i class="fas fa-headset" aria-hidden="true"></i></a>
+            <button class="k-nav-toggle" type="button" aria-controls="kNavCollapse" aria-expanded="false" aria-label="القائمة" data-k-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+            
+    <div class="k-page-band">
+        <div class="container">
+            <nav class="k-crumb" aria-label="breadcrumb">
+                                    <a href="/index.php">Portal Home</a><span class="sep" aria-hidden="true">&lsaquo;</span>                                    <a href="/clientarea.php">Client Area</a><span class="sep" aria-hidden="true">&lsaquo;</span>                                    <span aria-current="page">View Ticket</span>                            </nav>
+            <h1>View Ticket</h1>
+        </div>
+    </div>
+
+    <section id="main-body">
+        <div class="container">
+            <div class="row">
+
+                            <div class="col-lg-4 col-xl-3">
+                    <div class="sidebar">
+                            <div menuItemName="Ticket Information" class="mb-3 card card-sidebar">
+        <div class="card-header">
+            <h3 class="card-title m-0">
+                <i class="fa-ticket-alt"></i>&nbsp;                Ticket Information
+                                <i class="fas fa-chevron-up card-minimise float-right"></i>
+            </h3>
+        </div>
+        <div class="collapsable-card-body">
+                            <div class="card-body">
+                    <p><strong>Help setting up my email account</strong></p><p>Department: Technical Support<br>Submitted: 23/12/2026 (10:05)<br>Last Updated: 24/12/2026 (14:20)<br>Priority: Medium</p>
+                </div>
+                                </div>
+            </div>
+                        </div>
+                                    </div>
+                        <div class="col-lg-8 col-xl-9 primary-content">
+    
+    
+    <div class="card view-ticket">
+        <div class="card-body p-3">
+            <h3 class="card-title">
+                View Ticket #482913
+                <div class="ticket-actions float-sm-right mt-3 mt-sm-0">
+                    <button id="ticketReply" type="button" class="btn btn-default btn-sm" onclick="smoothScroll('#ticketReplyContainer')">
+                        <i class="fas fa-pencil-alt fa-fw"></i>
+                        Reply
+                    </button>
+                                                                        <button class="btn btn-danger btn-sm" onclick="window.location='?tid=482913&amp;c=abc123&amp;closeticket=true'">
+                                <i class="fas fa-times fa-fw"></i>
+                                Close
+                            </button>
+                                                            </div>
+            </h3>
+
+            <p>
+                Subject:
+                <strong>Help setting up my email account</strong>
+            </p>
+        </div>
+
+                    <div class="card-body">
+                <div class="ticket-reply markdown-content staff">
+                    <div class="posted-by">
+                        Posted by <span class="posted-by-name">Support Team</span> on <span class="posted-on">24/12/2026 (14:20)</span>
+                    </div>
+                    <div class="message p-3">
+                        <p>Hello Ahmed,</p><p>You can create email accounts from cPanel &gt; Email Accounts. Let us know if you need more help.</p>
+                                                                    </div>
+                                    </div>
+            </div>
+                    <div class="card-body">
+                <div class="ticket-reply markdown-content">
+                    <div class="posted-by">
+                        Posted by <span class="posted-by-name">Ahmed Hassan</span> on <span class="posted-on">23/12/2026 (10:05)</span>
+                    </div>
+                    <div class="message p-3">
+                        <p>Hi, how do I set up an email account for my domain?</p>
+                                                                    </div>
+                                    </div>
+            </div>
+            </div>
+
+    <div class="card d-print-none" id="ticketReplyContainer">
+        <div class="card-body">
+            <h3 class="card-title">Reply</h3>
+
+            <form method="post" action="F:\Whmcs-template/preview-builder/build.php?tid=482913&amp;c=abc123&amp;postreply=true" enctype="multipart/form-data" role="form" id="frmReply">
+                <div class="row">
+                    <div class="form-group col-md-4">
+                        <label for="inputName">Name</label>
+                        <input class="form-control" type="text" name="replyname" id="inputName" value="Ahmed Hassan" disabled="disabled">
+                    </div>
+                    <div class="form-group col-md-5">
+                        <label for="inputEmail">Email Address</label>
+                        <input class="form-control" type="text" name="replyemail" id="inputEmail" value="ahmed@example.com" disabled="disabled">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="inputMessage">Message</label>
+                    <textarea name="replymessage" id="inputMessage" rows="12" class="form-control markdown-editor" data-auto-save-name="ctr482913"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="inputAttachments">Attachments</label>
+                    <div class="input-group mb-1 attachment-group">
+                        <div class="custom-file">
+                            <label class="custom-file-label text-truncate" for="inputAttachment1" data-default="Choose file">
+                                Choose file
+                            </label>
+                            <input type="file" class="custom-file-input" name="attachments[]" id="inputAttachment1">
+                        </div>
+                        <div class="input-group-append">
+                            <button class="btn btn-default" type="button" id="btnTicketAttachmentsAdd">
+                                <i class="fas fa-plus"></i>
+                                Add More
+                            </button>
+                        </div>
+                    </div>
+                    <div class="file-upload w-hidden">
+                        <div class="input-group mb-1 attachment-group">
+                            <div class="custom-file">
+                                <label class="custom-file-label text-truncate">
+                                    Choose file
+                                </label>
+                                <input type="file" class="custom-file-input" name="attachments[]">
+                            </div>
+                        </div>
+                    </div>
+                    <div id="fileUploadsContainer"></div>
+                    <div class="text-muted">
+                        <small>Allowed File Extensions: .jpg, .gif, .png, .pdf (Max file size: 2 MB)</small>
+                    </div>
+                </div>
+
+                <div class="form-group text-center">
+                    <input class="btn btn-primary" type="submit" name="save" value="Submit" />
+                    <input class="btn btn-default" type="reset" value="Cancel" onclick="jQuery('#ticketReply').click()" />
+                </div>
+            </form>
+
+        </div>
+    </div>
+            </div>
+            </div>
+                            <div class="clearfix"></div>
+        </div>
+    </section>
+
+    <footer id="footer" class="k-footer">
+    <div class="container">
+        <div class="k-footer-grid">
+            <div>
+                <a class="k-footer-logo" href="/index.php"><img src="/templates/katechs/images/logo.png" alt="Knoz Tech" width="200" height="77"></a>
+                <p>نحن شركة مصريه رسمية بالقاهره نقدم حلولًا رقمية متكاملة تساعدك على الوصول إلى أهدافك بكل احترافية. نحن متخصصون في تصميم مواقع إلكترونية مبتكرة تلبي جميع احتياجاتك</p>
+                <p><strong>الرقم الضريبي: 107-241-769</strong></p>
+                <ul class="k-social">
+                    <li><a href="https://www.facebook.com/1katechs" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.instagram.com/ka.techs/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://x.com/KA_TECHS" target="_blank" rel="noreferrer" aria-label="X"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="https://www.youtube.com/@KATECHS-j9h" target="_blank" rel="noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@ka.techs" target="_blank" rel="noreferrer" aria-label="TikTok"><svg width="14" height="14" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3v178.8A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>الخدمات</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/hosting.php">دومين و استضافة</a></li>
+                    <li><a href="/emails.php">بريد إلكتروني</a></li>
+                    <li><a href="/services.php">مواقع ويب</a></li>
+                    <li><a href="/seo.php">تحسين محركات البحث سيو</a></li>
+                    <li><a href="/app-development.php">تطبيقات الجوال</a></li>
+                    <li><a href="/digital-marketing.php">تسويق إلكتروني</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>روابط هامة</h3>
+                <ul class="k-footer-links">
+                    <li><a href="/index.php">الرئيسيه</a></li>
+                    <li><a href="/about-us.php">من نحن</a></li>
+                    <li><a href="/contact.php">اتصل بنا</a></li>
+                    <li><a href="/privacy-policy.php">الشروط والاحكام</a></li>
+                    <li><a href="/jobs.php">التوظيف</a></li>
+                    <li><a href="/clientarea.php">منطقة العملاء</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>تواصل</h3>
+                <ul class="k-footer-info">
+                    <li><i class="fab fa-whatsapp" aria-hidden="true"></i><span>واتساب</span><a href="https://wa.me/201555085828" target="_blank" rel="noreferrer" dir="ltr">+201555085828</a></li>
+                    <li><i class="fas fa-envelope" aria-hidden="true"></i><span>مبيعات</span><a href="mailto:sales@katechs.com">sales@katechs.com</a></li>
+                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>العنوان</span>مصر - القاهره - التجمع الخامس - بلس مول المستثمرين - مكتب RO1</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="k-footer-shape" aria-hidden="true">
+        <img src="/templates/katechs/images/footer-shape-one.png" alt="" width="270" height="235">
+        <img src="/templates/katechs/images/footer-shape-two.png" alt="" width="270" height="235">
+    </div>
+</footer>
+<div class="k-footer-bar">
+    <div class="container">
+        <p>جميع الحقوق محفوظة لـ كنوز الجيل للتكنولوجيا المتطورة (KATECHS) © 2011-2026</p>
+            </div>
+</div>
+<a href="https://wa.me/201555085828" class="k-whatsapp" target="_blank" rel="noreferrer" aria-label="تواصل معنا عبر واتساب">
+    <img src="/templates/katechs/images/whatsapp.png" alt="" aria-hidden="true" width="56" height="56">
+</a>
+
+    <div id="fullpage-overlay" class="w-hidden">
+        <div class="outer-wrapper">
+            <div class="inner-wrapper">
+                <img src="/assets/img/overlay-spinner.svg" alt="">
+                <br>
+                <span class="msg"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal system-modal fade" id="modalAjax" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only">إغلاق</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    جارٍ التحميل...
+                </div>
+                <div class="modal-footer">
+                    <div class="float-left loader">
+                        <i class="fas fa-circle-notch fa-spin"></i>
+                        جارٍ التحميل...
+                    </div>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        إغلاق
+                    </button>
+                    <button type="button" class="btn btn-primary modal-submit">
+                        إرسال
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <form action="#" id="frmGeneratePassword">
+    <div class="modal fade" id="modalGeneratePassword">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h4 class="modal-title">
+                        إنشاء كلمة مرور
+                    </h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="alert alert-danger w-hidden" id="generatePwLengthError">
+                        يجب أن يكون الطول بين 8 و64
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwLength" class="col-sm-4 col-form-label">طول كلمة المرور</label>
+                        <div class="col-sm-8">
+                            <input type="number" min="8" max="64" value="12" step="1" class="form-control input-inline input-inline-100" id="inputGeneratePasswordLength">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="generatePwOutput" class="col-sm-4 col-form-label">Generated Password</label>
+                        <div class="col-sm-8">
+                            <input type="text" class="form-control" id="inputGeneratePasswordOutput">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-8 offset-sm-4">
+                            <button type="submit" class="btn btn-default btn-sm">
+                                <i class="fas fa-plus fa-fw"></i>
+                                إنشاء جديدة
+                            </button>
+                            <button type="button" class="btn btn-default btn-sm copy-to-clipboard" data-clipboard-target="#inputGeneratePasswordOutput">
+                                <img src="/assets/img/clippy.svg" alt="Copy to clipboard" width="15">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        إغلاق
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btnGeneratePasswordInsert" data-clipboard-target="#inputGeneratePasswordOutput">
+                        نسخ وإدراج
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+    <script src="/templates/katechs/js/katechs.js?v=preview"></script>
+    
+
+</body>
+</html>
